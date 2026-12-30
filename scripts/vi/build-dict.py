@@ -120,9 +120,12 @@ def entries():
     t=open(R+'src/resources/dictionary.ts').read()
     return re.findall(r"url: '([^']+)',\s*length: \d+,\s*language: 'en'",t)
 OV={}
-for l in open(R+'scripts/vi/overrides.txt',encoding='utf-8'):
-    if l[0]=='#' or '=' not in l: continue
-    k,v=l.split(' = ',1); OV[k.strip() if k[0]=='^' else k.strip().lower()]=v.strip().replace(' | ','|')
+# The files that come later win.
+for f in('oxford.txt','overrides.txt'):
+    for l in open(os.path.join(R,'scripts','vi',f),encoding='utf-8'):
+        if l[0]=='#' or '=' not in l: continue
+        k,v=l.split(' = ' if ' = ' in l else '=',1); k=k.strip()
+        OV[k if k[0]=='^' else k.lower()]=v.strip().replace(' | ','|')
 WN={}
 P={'noun':'n','verb':'v','adj':'adj','adv':'adv'}
 for p,t in P.items():

@@ -2,7 +2,7 @@
 
 `public/vi/dict.json` chứa nghĩa tiếng Việt dùng chung cho mọi bộ từ tiếng Anh. Tệp được tạo từ:
 
-1. `overrides.txt`: nghĩa viết tay, ưu tiên cao nhất. Muốn sửa nghĩa một từ thì sửa ở đây.
+1. `overrides.txt`: nghĩa viết tay, ưu tiên cao nhất. Muốn sửa nghĩa một từ thì sửa ở đây. `oxford.txt` cũng là nghĩa viết tay, cho Oxford 3000 và TOEIC.
 2. Từ điển Anh–Việt của Hồ Ngọc Đức (Free Vietnamese Dictionary Project, giấy phép GPL), tệp `anhviet109K.txt` lấy từ
    https://github.com/yenthanh132/avdict-database-sqlite-converter
 3. WordNet 3.1 (Princeton University), lời giải nghĩa tiếng Anh cho từ mà hai nguồn trên không có. Lấy từ gói npm `wordnet-db`.
