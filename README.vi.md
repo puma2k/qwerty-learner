@@ -11,7 +11,7 @@ Bản sửa đổi từ [RealKai42/qwerty-learner](https://github.com/RealKai42/
 
 ## Chưa có
 
-- Câu ví dụ mới dịch cho 8.159 câu của bộ Oxford 3000 (các bộ khác dùng chung câu thì cũng có). Bài đọc mới dịch 26 bài dễ. Phần còn lại chỉ có tiếng Anh.
+- Câu ví dụ mới dịch cho 9.719 câu của bộ Oxford 3000 (các bộ khác dùng chung câu thì cũng có). Bài đọc mới dịch 26 bài dễ. Phần còn lại chỉ có tiếng Anh.
 - Cụm từ trong mục "Cách dùng" chỉ có tiếng Anh.
 - Một phần nhỏ từ và cụm từ chưa có nghĩa tiếng Việt, được ghi rõ là "(chưa có nghĩa tiếng Việt)".
 
