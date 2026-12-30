@@ -11,9 +11,9 @@ Bản sửa đổi từ [RealKai42/qwerty-learner](https://github.com/RealKai42/
 
 ## Chưa có
 
-- Câu ví dụ, cụm từ và bài đọc chỉ có tiếng Anh, chưa có bản dịch tiếng Việt.
+- Câu ví dụ mới dịch cho 3.429 câu của bộ Oxford 3000 (các bộ khác dùng chung câu thì cũng có). Bài đọc mới dịch 26 bài dễ. Phần còn lại chỉ có tiếng Anh.
+- Cụm từ trong mục "Cách dùng" chỉ có tiếng Anh.
 - Một phần nhỏ từ và cụm từ chưa có nghĩa tiếng Việt, được ghi rõ là "(chưa có nghĩa tiếng Việt)".
-- Trang giới thiệu (`/about`) chỉ có tiếng Anh và tiếng Trung.
 
 ## Chạy trên máy
 
@@ -26,4 +26,4 @@ Lần đầu cần mạng và mất vài phút để tải thư viện. Khi ch�
 
 ## Đưa lên mạng
 
-Đẩy thư mục này lên GitHub, rồi nhập vào Vercel. Lệnh build là `yarn build`, thư mục kết quả là `build`.
+Vào https://vercel.com/new, chọn repo này rồi bấm Deploy. Cấu hình đã có sẵn trong `vercel.json`.

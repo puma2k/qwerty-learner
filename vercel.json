@@ -8,15 +8,7 @@
   },
   "rewrites": [
     {
-      "source": "/gallery",
-      "destination": "/gallery.html"
-    },
-    {
-      "source": "/articles",
-      "destination": "/articles.html"
-    },
-    {
-      "source": "/((?!(?:about|article-texts|article-words|assets|dicts|examples|meanings|notes|sounds|word-library|wordlist)/).*)",
+      "source": "/((?!(?:about|article-texts|article-words|assets|dicts|examples|meanings|notes|sounds|senses|vi|word-library)/).*)",
       "destination": "/index.html"
     }
   ],
@@ -30,5 +22,8 @@
         }
       ]
     }
-  ]
+  ],
+  "buildCommand": "yarn build",
+  "outputDirectory": "build",
+  "installCommand": "yarn install --frozen-lockfile --ignore-scripts"
 }

@@ -1,9 +1,10 @@
 import { isFromIntroduction } from './supportLink'
 import { tabStorage } from './tabStorage'
 import { SITE_URL } from '@/components/CopyLink'
+import { isVietnamese } from '@/i18n/vietnamese'
 
 /** The introduction is a page of its own in public/about, outside of this app. It reads the language of the interface, and can change it. */
-export const INTRODUCTION_URL = `${SITE_URL}about/`
+export const INTRODUCTION_URL = `${SITE_URL}${isVietnamese() ? 'gioi-thieu.html' : 'about/'}`
 
 /** Read at the start, because a sheet on a phone adds an entry of its own. A link that was opened in a new tab has nothing behind it. */
 const hasPageBehind = window.history.length > 1

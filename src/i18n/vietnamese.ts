@@ -6,21 +6,41 @@ export const isVietnamese = () => i18n.language === 'vi'
 /** The parts of speech of a word with their meanings, as "n:...|v:...". See scripts/vi/README.md. */
 type Meanings = Record<string, string | undefined>
 let meanings: Promise<Meanings> | undefined
+let sentences: Promise<Meanings> | undefined
+let articles: Promise<Record<string, string[] | undefined>> | undefined
 
-async function download(): Promise<Meanings> {
+async function download<T>(file: string): Promise<T> {
   const prefix = REACT_APP_DEPLOY_ENV === 'pages' ? '/qwerty-learner' : ''
-  const response = await fetch(`${prefix}/vi/dict.json`)
-  if (!response.ok) throw new Error(`Failed to load the Vietnamese meanings: ${response.status}`)
+  const response = await fetch(`${prefix}/vi/${file}.json`)
+  if (!response.ok) throw new Error(`Failed to load the Vietnamese ${file}: ${response.status}`)
   return response.json()
 }
 
 /** All dictionaries share one file, so it is loaded once. */
 export function loadMeanings(): Promise<Meanings> {
-  meanings ??= download().catch((error) => {
+  meanings ??= download<Meanings>('dict').catch((error) => {
     meanings = undefined
     throw error
   })
   return meanings
+}
+
+/** The translations of example sentences by their English. Without a connection, the English stands alone. */
+export function loadSentenceTranslations(): Promise<Meanings> {
+  sentences ??= download<Meanings>('examples').catch(() => {
+    sentences = undefined
+    return {}
+  })
+  return sentences
+}
+
+/** The translations of the sentences of an article, in their order. Most articles have none yet. */
+export async function loadArticleTranslation(id: string): Promise<string[] | undefined> {
+  articles ??= download<Record<string, string[] | undefined>>('articles').catch(() => {
+    articles = undefined
+    return {}
+  })
+  return (await articles)[id]
 }
 
 const toKind = (pos: string) =>

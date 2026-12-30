@@ -46,7 +46,7 @@ export async function loadSentences(dictId: string): Promise<Map<string, Sentenc
       return
     texts.add(example.en)
     // Without a translation of the sentence, the meaning of its word is the hint.
-    const zh = isVietnamese() ? `${word.name}: ${word.trans.join('; ')}` : example.zh
+    const zh = isVietnamese() && !example.zh ? `${word.name}: ${word.trans.join('; ')}` : example.zh
     sentences.set(word.name, { ...example, zh, word, chapter: getChapterOf(dictId, index) })
   })
   return sentences

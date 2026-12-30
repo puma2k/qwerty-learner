@@ -1,4 +1,4 @@
-import { isVietnamese, translateWords } from '@/i18n/vietnamese'
+import { isVietnamese, loadSentenceTranslations, translateWords } from '@/i18n/vietnamese'
 import { CUSTOM_URL, parseCustomUrl } from '@/resources/customDictionaryIndex'
 import { dictionaries, idDictionaryMap } from '@/resources/dictionary'
 import type { Word, WordExamples, WordNotes, WordSenses } from '@/typings'
@@ -56,11 +56,14 @@ export function getSensesUrl(dictId: string): string | undefined {
   return `/senses/${encodeURIComponent(dictId)}.${WORD_SENSES.version}.json`
 }
 
-/** Sentences, collocations and tips are only translated to Chinese. In Vietnamese, their English stays and the Chinese goes. */
+/** Sentences, collocations and tips are only translated to Chinese. In Vietnamese, the Chinese goes, and some sentences have a translation of their own. */
 export async function examplesFetcher(url: string): Promise<WordExamples> {
   const examples = await fetchJson<WordExamples>(url)
   if (!isVietnamese()) return examples
-  return Object.fromEntries(Object.entries(examples).map(([key, example]) => [key, example && { ...example, zh: '' }]))
+  const translations = await loadSentenceTranslations()
+  return Object.fromEntries(
+    Object.entries(examples).map(([key, example]) => [key, example && { ...example, zh: translations[example.en] ?? '' }]),
+  )
 }
 
 export async function notesFetcher(url: string): Promise<WordNotes> {

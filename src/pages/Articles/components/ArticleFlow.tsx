@@ -164,7 +164,7 @@ function ArticleTitle({ article, isGone }: { article: Article; isGone: boolean }
       </h1>
       {library && (
         <p className="text-[13px] text-muted-foreground">
-          {`${library.titleZh}，${getByline(library, i18n.language !== 'zh')}`}
+          {i18n.language === 'vi' ? getByline(library, true) : `${library.titleZh}，${getByline(library, i18n.language !== 'zh')}`}
           {/* Nobody should take the words for those of a known translation. The end of the article names the license. */}
           {library.authorZh && ` · ${t('article.aiEnglish')}`}
           {!library.authorZh && needsCredit(library) && (

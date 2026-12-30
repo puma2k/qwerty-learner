@@ -1338,9 +1338,9 @@
     "more": "Thêm về {{name}}",
     "name": "Tên bài",
     "deleted": "Đã xoá “{{name}}”.",
-    "sources": "Các bài thuộc phạm vi công cộng hoặc có giấy phép mở, nguồn ghi ở cuối mỗi bài. Bản dịch tiếng Trung do AI tạo và được ẩn trong giao diện tiếng Việt.",
+    "sources": "Các bài thuộc phạm vi công cộng hoặc có giấy phép mở, nguồn ghi ở cuối mỗi bài. Hiện có 26 bài dễ kèm bản dịch tiếng Việt do AI thực hiện.",
     "repositories": "Các bài lấy từ {{total}} kho mã nguồn mở",
-    "ai": "Phần tiếng Trung do AI dịch",
+    "ai": "Bản dịch tiếng Việt (nếu có) do AI thực hiện",
     "separator": ", ",
     "loadFailed": "Không tải được bài",
     "saveFailed": "Trình duyệt không lưu được bài hoặc kết quả vừa rồi. Có thể hết dung lượng hoặc không được phép lưu. Đừng đóng trang này.",
@@ -1364,7 +1364,7 @@
     "settings": {
       "title": "Cài đặt bài đọc",
       "translation": "Hiện bản dịch",
-      "translationDetail": "Chưa có bản dịch tiếng Việt cho các bài",
+      "translationDetail": "Hiện có cho 26 bài dễ",
       "noTranslation": "Bài này không có bản dịch"
     },
     "removed": {

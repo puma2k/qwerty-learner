@@ -13,5 +13,8 @@ Tạo lại tệp:
 python3 scripts/vi/build-dict.py <đường dẫn tới anhviet109K.txt> <thư mục dict của wordnet-db>
 ```
 
-Định dạng: `"từ": "n:nghĩa|v:nghĩa"`. Tiền tố `~run|` nghĩa là lấy theo từ gốc "run", tiền tố `*` nghĩa là lời giải nghĩa bằng tiếng Anh,
+`public/vi/examples.json` là bản dịch câu ví dụ, theo câu tiếng Anh. `public/vi/articles.json` là bản dịch bài đọc, mỗi phần tử ứng với một câu
+theo thứ tự trong `public/article-texts/`. Các bản dịch này do AI thực hiện.
+
+Định dạng của `dict.json`: `"từ": "n:nghĩa|v:nghĩa"`. Tiền tố `~run|` nghĩa là lấy theo từ gốc "run", tiền tố `*` nghĩa là lời giải nghĩa bằng tiếng Anh,
 khoá có `^` ở đầu phân biệt chữ hoa (`^China`).
