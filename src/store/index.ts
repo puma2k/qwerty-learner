@@ -6,6 +6,7 @@ import { reviewInfoAtom } from './reviewInfoAtom'
 import type { PracticeWord } from './wordBookAtom'
 import { DAILY_REVIEW_ID, isPracticeListId, toPracticeListDictionary, wordBookPracticeAtom } from './wordBookAtom'
 import { defaultFontSizeConfig } from '@/constants'
+import { DEFAULT_DICT_ID } from '@/constants/defaultDict'
 import { idDictionaryMap } from '@/resources/dictionary'
 import { correctSoundResources, keySoundResources, wrongSoundResources } from '@/resources/soundResource'
 import type {
@@ -26,7 +27,7 @@ import { atom } from 'jotai'
 
 // The first render needs the saved place. Otherwise the word of another chapter shows for a moment, and the words
 // are set up again when the place arrives, which loses the letters typed until then.
-export const currentDictIdAtom = atomWithSafeStorage('currentDict', readStoredValue('currentDict', 'cet4'))
+export const currentDictIdAtom = atomWithSafeStorage('currentDict', readStoredValue('currentDict', DEFAULT_DICT_ID))
 export const currentDictInfoAtom = atom<Dictionary>((get) => {
   const id = get(currentDictIdAtom)
   // A dictionary of the user can change.

@@ -75,6 +75,10 @@ export default function useSpeech(text: string, option?: Partial<SpeechSynthesis
             utterance.lang = 'zh-CN'
             const voice = chineseVoice(synth)
             if (voice) utterance.voice = voice
+          } else if (/[\u00c0-\u1ef9]/.test(text)) {
+            utterance.lang = 'vi-VN'
+            const voice = synth.getVoices().find(({ lang }) => lang.toLowerCase().startsWith('vi'))
+            if (voice) utterance.voice = voice
           }
 
           // end/error from a cancelled utterance belong to an older session.

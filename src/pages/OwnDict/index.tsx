@@ -7,6 +7,7 @@ import UndoToast from '@/components/UndoToast'
 import { Button } from '@/components/ui/button'
 import { SearchField } from '@/components/ui/search-field'
 import { FIELD } from '@/components/ui/styles'
+import { DEFAULT_DICT_ID } from '@/constants/defaultDict'
 import { useBackToPractice, useNextPageState } from '@/hooks/useBackToPractice'
 import { useLeaveOnEscape } from '@/hooks/useLeaveOnEscape'
 import { useVisibleRows } from '@/hooks/useVisibleRows'
@@ -218,7 +219,8 @@ function DeleteDict({ id, name }: { id: string; name: string }) {
     try {
       await deleteCustomDict(id)
       // The practice needs a dictionary to go on with.
-      if (currentDictId === id) openChapter({ dictId: 'cet4', ...(getSavedPlace('cet4') ?? { chapter: 0, progress: null }) })
+      if (currentDictId === id)
+        openChapter({ dictId: DEFAULT_DICT_ID, ...(getSavedPlace(DEFAULT_DICT_ID) ?? { chapter: 0, progress: null }) })
       navigate('/gallery', { state: { ...nextPageState, shelfOf: id }, replace: true })
     } catch {
       showNotice(t('ownDict.saveFailed'))

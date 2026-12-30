@@ -54,7 +54,7 @@ export default function PhoneArticlePage({ id }: { id: string }) {
   }
   if (status === 'missing') return <Navigate to="/articles" replace />
 
-  const name = (article?.library ? (i18n.language === 'en' ? article.library.title : article.library.titleZh) : article?.text?.name) ?? ''
+  const name = (article?.library ? (i18n.language !== 'zh' ? article.library.title : article.library.titleZh) : article?.text?.name) ?? ''
   const hasParts = isTyping && isWhole && !!article && article.starts.length > 1
   const place = !article
     ? undefined
@@ -177,7 +177,7 @@ function Practice({ later, action, notice, onListen, ...props }: PracticeProps) 
             <h1 translate="no" className="text-[17px] leading-snug font-semibold wrap-break-word text-foreground">
               {heading}
             </h1>
-            {library && <p className="text-[13px] text-muted-foreground">{getByline(library, i18n.language === 'en')}</p>}
+            {library && <p className="text-[13px] text-muted-foreground">{getByline(library, i18n.language !== 'zh')}</p>}
           </>
         )
       }

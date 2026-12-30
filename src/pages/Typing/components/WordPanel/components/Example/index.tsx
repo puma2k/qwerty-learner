@@ -198,7 +198,7 @@ export function ExampleText({
         </p>
       )}
       <p className="mt-0.5 text-[0.8em] leading-normal text-muted-foreground phone:text-[0.867em]">
-        {showTrans && <span className="mr-2.5">{example.zh}</span>}
+        {showTrans && example.zh && <span className="mr-2.5">{example.zh}</span>}
         <Source example={example} />
         {inlineNotes && showTrans && !isWordHidden && hasNotesDict && dictId && (
           <StudyNotesHint dictId={dictId} word={word} notation={notation} onLook={onLook} />

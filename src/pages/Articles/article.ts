@@ -1,6 +1,7 @@
 import type { CleanLine } from './cleanText'
 import { countWords } from './cleanText'
 import { findPart, splitParts } from './parts'
+import { isVietnamese } from '@/i18n/vietnamese'
 import type { LibraryArticle } from '@/resources/articles'
 import { libraryArticles } from '@/resources/articles'
 import type { ArticleLine, ArticleScore, IArticleProgress, IArticleRecord, IArticleText } from '@/utils/db/articles'
@@ -27,7 +28,7 @@ const downloads = new Map<string, Promise<Article>>()
 async function download(library: LibraryArticle): Promise<Article> {
   const paragraphs = await fetchJson<{ en: string; zh: string }[][]>(`/article-texts/${library.id}.json`)
   const lines = paragraphs
-    .flatMap((rows, paragraph) => rows.map(({ en, zh }) => ({ text: en, zh, paragraph })))
+    .flatMap((rows, paragraph) => rows.map(({ en, zh }) => ({ text: en, zh: isVietnamese() ? undefined : zh, paragraph })))
     .map((line, id) => ({ ...line, id }))
   return { id: library.id, library, lines, starts: splitParts(lines) }
 }

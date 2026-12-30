@@ -18,7 +18,9 @@ import PhoneNotice from '@/components/phone/PhoneNotice'
 import PhoneWaiting from '@/components/phone/PhoneWaiting'
 import PracticeHeader from '@/components/phone/PracticeHeader'
 import { usePhonePractice } from '@/components/phone/usePhonePractice'
+import { DEFAULT_DICT_ID } from '@/constants/defaultDict'
 import { getDictionaryName } from '@/i18n/dictionary'
+import { isVietnamese } from '@/i18n/vietnamese'
 import SaveFailureNotice from '@/pages/Typing/components/SaveFailureNotice'
 import { AfterPaint } from '@/pages/Typing/phone/AfterPaint'
 import PhoneMenu from '@/pages/Typing/phone/PhoneMenu'
@@ -91,7 +93,7 @@ export default function PhoneSentencePage() {
           detail={isEmpty ? t('sentence.emptyDetail') : dictionaryName}
           actions={[
             isEmpty
-              ? { text: t('sentence.openDefault'), onClick: () => page.openDict('cet4') }
+              ? { text: t('sentence.openDefault'), onClick: () => page.openDict(isVietnamese() ? DEFAULT_DICT_ID : 'cet4') }
               : { text: t('sentence.result.restart'), onClick: () => goToGroup(0) },
             { text: t('sentence.chooseDictionary'), onClick: page.openGallery },
           ]}

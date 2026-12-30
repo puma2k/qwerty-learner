@@ -233,7 +233,7 @@ export const applySettingsAtom = atom(null, (get, set, { settings }: BackupState
 
   const language = settings[LANGUAGE_KEY]
   const oldLanguage = i18n.language as InterfaceLanguage
-  if ((language === 'zh' || language === 'en') && language !== oldLanguage) {
+  if ((language === 'zh' || language === 'en' || language === 'vi') && language !== oldLanguage) {
     changeInterfaceLanguage(language)
     undos.push(() => {
       if (i18n.language === language) changeInterfaceLanguage(oldLanguage)

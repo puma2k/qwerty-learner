@@ -1,5 +1,6 @@
 import { useIsSkippingKnown } from './useIsSkippingKnown'
 import { CHAPTER_LENGTH } from '@/constants'
+import { isVietnamese } from '@/i18n/vietnamese'
 import { currentChapterAtom, currentDictInfoAtom, reviewModeInfoAtom } from '@/store'
 import { OTHER_TAB_DELAY, isOtherTabOpeningChapter } from '@/store/otherTab'
 import { isPracticeListId, wordBookPracticeAtom } from '@/store/wordBookAtom'
@@ -44,7 +45,7 @@ export function useWordList(): UseWordListResult {
   const { words: listWords } = useAtomValue(wordBookPracticeAtom)
   const isPracticeList = isPracticeListId(currentDictInfo.id)
 
-  const isFirstChapter = !isReviewMode && currentDictInfo.id === 'cet4' && currentChapter === 0
+  const isFirstChapter = !isVietnamese() && !isReviewMode && currentDictInfo.id === 'cet4' && currentChapter === 0
   const { data: dictWordList, error, isLoading, mutate } = useSWR(isPracticeList ? null : currentDictInfo.url, wordListFetcher)
   // These words do not come from the dictionary. Its arrival must not restart a chapter that the user already types.
   const hasOwnWords = isFirstChapter || isReviewMode

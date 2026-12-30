@@ -14,8 +14,10 @@ import PageContent from '@/components/PageContent'
 import { EmptyMessage } from '@/components/PageFrame'
 import PracticeSidebar from '@/components/PracticeSidebar'
 import { Button } from '@/components/ui/button'
+import { DEFAULT_DICT_ID } from '@/constants/defaultDict'
 import { useNeedsKeyboard } from '@/hooks/useNeedsKeyboard'
 import { getDictionaryName } from '@/i18n/dictionary'
+import { isVietnamese } from '@/i18n/vietnamese'
 import BrandMenu from '@/pages/Typing/components/BrandMenu'
 import MoreMenu from '@/pages/Typing/components/MoreMenu'
 import SaveFailureNotice from '@/pages/Typing/components/SaveFailureNotice'
@@ -75,7 +77,11 @@ export default function SentencePage() {
                 <Button type="button" onClick={page.openGallery}>
                   {t('sentence.chooseDictionary')}
                 </Button>
-                <Button type="button" variant="outline" onClick={() => (isEmpty ? page.openDict('cet4') : goToGroup(0))}>
+                <Button
+                  type="button"
+                  variant="outline"
+                  onClick={() => (isEmpty ? page.openDict(isVietnamese() ? DEFAULT_DICT_ID : 'cet4') : goToGroup(0))}
+                >
                   {t(isEmpty ? 'sentence.openDefault' : 'sentence.result.restart')}
                 </Button>
               </div>

@@ -9,8 +9,9 @@ import { useAtom } from 'jotai'
 import { useTranslation } from 'react-i18next'
 
 const languages: { value: InterfaceLanguage; name: string; lang: string }[] = [
-  { value: 'zh', name: '中文', lang: 'zh' },
+  { value: 'vi', name: 'Tiếng Việt', lang: 'vi' },
   { value: 'en', name: 'English', lang: 'en' },
+  { value: 'zh', name: '中文', lang: 'zh' },
 ]
 
 export default function ViewSetting() {

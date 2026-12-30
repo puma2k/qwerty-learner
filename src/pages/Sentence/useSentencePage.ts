@@ -6,6 +6,7 @@ import { readHistory, useSession } from './useSession'
 import { useSentenceInvite } from '@/components/Donation'
 import { useNextPageState } from '@/hooks/useBackToPractice'
 import { useDocumentTitle } from '@/hooks/useDocumentTitle'
+import { isVietnamese } from '@/i18n/vietnamese'
 import type { SentenceLocationState } from '@/pages/Gallery-N/hooks/useOpenChapter'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { SentenceHint } from '@/store/sentenceAtom'
@@ -126,7 +127,11 @@ export function useSentencePage() {
     onRecord,
     onFinish,
     readAloud,
-    voiceNotice: { isAsked: hasAskedForVoice, onClose: () => setHasAskedForVoice(false), onLeaveDictation: () => setHint('translation') },
+    voiceNotice: {
+      isAsked: hasAskedForVoice,
+      onClose: () => setHasAskedForVoice(false),
+      onLeaveDictation: () => setHint(isVietnamese() ? 'cloze' : 'translation'),
+    },
     hasSaveFailed,
     saveAgain: () => track(saveUnsavedSentences()),
     isEmpty,

@@ -14,7 +14,7 @@ const CHIP = `${TOOL_BUTTON} text-foreground`
 export function ArticleNameButton({ article, onLeave }: { article: Article; onLeave: () => void }) {
   const { t, i18n } = useTranslation()
   const { library, text } = article
-  const name = library ? (i18n.language === 'en' ? library.title : library.titleZh) : text?.name
+  const name = library ? (i18n.language !== 'zh' ? library.title : library.titleZh) : text?.name
   return (
     <Tooltip content={t('article.others')} hotkey="esc" placement="bottom" className="min-w-0">
       <button

@@ -219,7 +219,7 @@ type Options = {
 
 /** Every picture that the data is enough for, by the same rules as the page. */
 export function getPosters(stats: Stats, today: number, t: TFunction, language: string, { dictId, year }: Options = {}): SharePoster[] {
-  const isEnglish = language === 'en'
+  const isEnglish = language !== 'zh'
   return [
     getDotsPoster('words', stats.words.map(getStage), t),
     getDaysPoster(stats, today, t, year),

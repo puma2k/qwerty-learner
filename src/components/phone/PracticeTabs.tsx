@@ -22,7 +22,7 @@ export default function PracticeTabs({ current, onCurrent }: PracticeTabsProps) 
   const { t, i18n } = useTranslation()
   // The English words leave no room for the name on the narrowest phones.
   const size =
-    i18n.language === 'en' ? 'px-2 text-sm [@media(max-width:359px)]:px-1.5 [@media(max-width:359px)]:text-[13px]' : 'px-2 text-sm'
+    i18n.language !== 'zh' ? 'px-2 text-sm [@media(max-width:359px)]:px-1.5 [@media(max-width:359px)]:text-[13px]' : 'px-2 text-sm'
   const navigate = useNavigate()
   const { state } = useLocation()
   const open = (path: string) => {

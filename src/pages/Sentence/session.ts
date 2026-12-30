@@ -1,5 +1,6 @@
 import type { LineDraft } from './SentenceTyper'
 import type { LineScore } from './totals'
+import { isVietnamese } from '@/i18n/vietnamese'
 import type { SentenceHint } from '@/store/sentenceAtom'
 import type { ISentenceRecord, SentenceMistake, SentenceMode } from '@/utils/db/sentences'
 import { toDay } from '@/utils/review/schedule'
@@ -64,7 +65,7 @@ export function createSession(dictId: string, group: string[], hint: SentenceHin
   const dueWords = new Set(due.map(({ word }) => word))
   const fresh = toItems((rest.length > 0 ? rest : group).filter((word) => !dueWords.has(word)))
   const parts: SessionPart[] = [
-    { name: 'review', mode: 'translation', items: due },
+    { name: 'review', mode: isVietnamese() ? 'cloze' : 'translation', items: due },
     { name: 'copy', mode: 'copy', items: fresh },
     { name: 'again', mode: 'cloze', items: fresh },
   ]

@@ -1,9 +1,16 @@
 import { getShelfText } from '@/i18n/dictionary'
+import { isVietnamese } from '@/i18n/vietnamese'
 import { dictionaries, idDictionaryMap } from '@/resources/dictionary'
 import type { DictionarySet, DictionaryTab } from '@/resources/dictionaryShelves'
-import { dictionaryTabs, dictionaryVolumes, supersededDictionaries } from '@/resources/dictionaryShelves'
+import { dictionaryVolumes, dictionaryTabs as originalTabs, supersededDictionaries } from '@/resources/dictionaryShelves'
 import type { Dictionary } from '@/typings'
 import { isCustomDictId } from '@/utils/db/custom-dict-db'
+
+/** Schoolbooks and exams of China say little to learners in Vietnam, so they come after the rest. */
+const CHINESE_TABS = ['中小学', '四六级 · 考研']
+const EVERYDAY_TAB = '日常英语'
+const getRank = ({ name }: DictionaryTab) => (name === EVERYDAY_TAB ? 0 : CHINESE_TABS.includes(name) ? 2 : 1)
+const dictionaryTabs = isVietnamese() ? [...originalTabs].sort((a, b) => getRank(a) - getRank(b)) : originalTabs
 
 /** Dictionaries in a grid of cards, or the volumes of a set. */
 export type ShelfBlock = { dictionaries: Dictionary[] } | { set: DictionarySet }

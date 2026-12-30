@@ -1,5 +1,6 @@
+import { isVietnamese, translateWords } from '@/i18n/vietnamese'
 import { CUSTOM_URL, parseCustomUrl } from '@/resources/customDictionaryIndex'
-import { idDictionaryMap } from '@/resources/dictionary'
+import { dictionaries, idDictionaryMap } from '@/resources/dictionary'
 import type { Word, WordExamples, WordNotes, WordSenses } from '@/typings'
 
 /**
@@ -49,13 +50,31 @@ export function getNotesUrl(dictId: string): string | undefined {
 
 /** The common meanings of the words of a dictionary, with a sentence each. */
 export function getSensesUrl(dictId: string): string | undefined {
+  // They have a Chinese meaning each.
+  if (isVietnamese()) return undefined
   if (!supportsExampleResources(dictId) || WORD_SENSES.without.includes(dictId)) return undefined
   return `/senses/${encodeURIComponent(dictId)}.${WORD_SENSES.version}.json`
 }
 
-export const examplesFetcher = (url: string) => fetchJson<WordExamples>(url)
-export const notesFetcher = (url: string) => fetchJson<WordNotes>(url)
+/** Sentences, collocations and tips are only translated to Chinese. In Vietnamese, their English stays and the Chinese goes. */
+export async function examplesFetcher(url: string): Promise<WordExamples> {
+  const examples = await fetchJson<WordExamples>(url)
+  if (!isVietnamese()) return examples
+  return Object.fromEntries(Object.entries(examples).map(([key, example]) => [key, example && { ...example, zh: '' }]))
+}
+
+export async function notesFetcher(url: string): Promise<WordNotes> {
+  const notes = await fetchJson<WordNotes>(url)
+  if (!isVietnamese()) return notes
+  return Object.fromEntries(
+    Object.entries(notes).flatMap(([key, note]) =>
+      note?.c?.length ? [[key, { c: note.c.map(([expression]): [string, string] => [expression, '']) }]] : [],
+    ),
+  )
+}
 export const sensesFetcher = (url: string) => fetchJson<WordSenses>(url)
+
+const englishUrls = new Set(dictionaries.filter(({ language }) => language === 'en').map(({ url }) => url))
 
 export async function wordListFetcher(url: string): Promise<Word[]> {
   // The words of a dictionary of the user are in this browser.
@@ -63,6 +82,6 @@ export async function wordListFetcher(url: string): Promise<Word[]> {
     const { dictId, isAll } = parseCustomUrl(url)
     return (await import('./db/custom-dicts')).readCustomWords(dictId, isAll)
   }
-  const words = await fetchJson<Word[]>(url)
-  return words.map((word) => ({ ...word, trans: toTransList(word.trans) }))
+  const words = (await fetchJson<Word[]>(url)).map((word) => ({ ...word, trans: toTransList(word.trans) }))
+  return isVietnamese() && englishUrls.has(url) ? translateWords(words) : words
 }

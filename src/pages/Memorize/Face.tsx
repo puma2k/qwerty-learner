@@ -140,7 +140,7 @@ export default function Face({ word, phase, typed, status, isRight, onFlip }: Fa
         )}
       </div>
       {!isFront && (
-        <div lang="zh-CN" className="mt-3 text-xl leading-relaxed text-foreground phone:mt-2 phone:text-lg low:mt-0 low:text-base">
+        <div className="mt-3 text-xl leading-relaxed text-foreground phone:mt-2 phone:text-lg low:mt-0 low:text-base">
           {word.trans.map((line, index) => (
             <p key={index}>{line}</p>
           ))}

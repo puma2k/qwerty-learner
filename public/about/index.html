@@ -19,7 +19,7 @@
           var saved = localStorage.getItem('interfaceLanguage')
           if (!language && (saved === 'zh' || saved === 'en')) language = saved
         } catch (error) {}
-        document.documentElement.lang = language === 'en' ? 'en' : 'zh-Hans'
+        document.documentElement.lang = language === 'zh' ? 'zh-Hans' : 'en'
       })()
     </script>
     <script>

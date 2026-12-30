@@ -1,5 +1,6 @@
 import i18n from '.'
 import english from '@/locales/en/dictionaries.json'
+import vietnamese from '@/locales/vi/dictionaries.json'
 import { dictionaryVolumes, setsWithUsedName } from '@/resources/dictionaryShelves'
 import type { Dictionary } from '@/typings'
 
@@ -8,6 +9,8 @@ type DictionaryText = { name?: string; description?: string }
 const dictionaries: Record<string, DictionaryText | undefined> = english.dictionaries
 const tags: Record<string, string | undefined> = english.tags
 const shelves: Record<string, string | undefined> = english.shelves
+const viNames: Record<string, DictionaryText | undefined> = vietnamese.dictionaries
+const viLabels: Record<string, string | undefined> = vietnamese.labels
 
 /**
  * The name that people see on every page. A volume has the name of its set, because 三上 or Array says too little outside of it.
@@ -15,7 +18,12 @@ const shelves: Record<string, string | undefined> = english.shelves
  */
 export function getDictionaryName(dictionary: Pick<Dictionary, 'id' | 'name'>): string {
   const volume = dictionaryVolumes.get(dictionary.id)
-  if (!volume) return (i18n.language === 'en' && dictionaries[dictionary.id]?.name) || dictionary.name
+  if (!volume)
+    return (
+      (i18n.language === 'vi' && viNames[dictionary.id]?.name) ||
+      (i18n.language !== 'zh' && dictionaries[dictionary.id]?.name) ||
+      dictionary.name
+    )
   const { set, index } = volume
   const name = `${getShelfText(set.name)} ${getShelfText(set.volumes[index][1])}`
   return set.note && setsWithUsedName.has(set) ? i18n.t('gallery.nameWithNote', { name, note: getShelfText(set.note) }) : name
@@ -32,17 +40,22 @@ export function getDictionaryNameParts(dictionary: Pick<Dictionary, 'id' | 'name
 }
 
 export function getDictionaryDescription(dictionary: Pick<Dictionary, 'id' | 'description'>): string {
-  return (i18n.language === 'en' && dictionaries[dictionary.id]?.description) || dictionary.description
+  return (
+    (i18n.language === 'vi' && viNames[dictionary.id]?.description) ||
+    (i18n.language !== 'zh' && dictionaries[dictionary.id]?.description) ||
+    dictionary.description
+  )
 }
 
 export function getTagName(tag: string): string {
-  return (i18n.language === 'en' && tags[tag]) || tag
+  return (i18n.language === 'vi' && viLabels[tag]) || (i18n.language !== 'zh' && tags[tag]) || tag
 }
 
 /** The names around the dictionaries in the gallery. The numbers in them are {n} in the translation. */
 export function getShelfText(text: string): string {
-  if (i18n.language !== 'en') return text
+  if (i18n.language === 'zh') return text
   const numbers = text.match(/\d+/g) ?? []
-  const translation = shelves[text.replace(/\d+/g, '{n}')]
+  const key = text.replace(/\d+/g, '{n}')
+  const translation = (i18n.language === 'vi' && viLabels[key]) || shelves[key]
   return translation?.replace(/\{n\}/g, () => numbers.shift() ?? '') ?? text
 }

@@ -60,8 +60,8 @@ function ArticleRow({ article, today }: { article: ArticleStats; today: number }
   ]
     .filter(Boolean)
     .join(t('analysis.texts.comma'))
-  const title = i18n.language === 'en' || !nameZh ? name : nameZh
-  const subtitle = i18n.language === 'en' || !nameZh ? undefined : name
+  const title = i18n.language !== 'zh' || !nameZh ? name : nameZh
+  const subtitle = i18n.language !== 'zh' || !nameZh ? undefined : name
 
   return (
     <li>

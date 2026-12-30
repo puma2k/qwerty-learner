@@ -74,7 +74,7 @@ function List({ data, onOpen }: ListProps) {
   const leave = () => navigate('/')
   useLeaveOnEscape(leave)
   const { t, i18n } = useTranslation()
-  const isEnglish = i18n.language === 'en'
+  const isEnglish = i18n.language !== 'zh'
   const setNotice = useSetAtom(articleNoticeAtom)
   const list = useArticleList(data)
   const { query, setQuery, isSearching, kinds, kind, setKind, last, shownOwn, pickedItems, shown, getPlace } = list

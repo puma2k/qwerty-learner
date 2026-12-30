@@ -1,0 +1,472 @@
+{
+  "dictionaries": {
+    "Oxford3000": {
+      "name": "Oxford 3000",
+      "description": "Khoảng 3.000 từ cốt lõi của tiếng Anh, có cả từ cơ bản. Nên bắt đầu từ đây"
+    },
+    "Oxford5000": {
+      "name": "Oxford 5000",
+      "description": "Nhiều hơn Oxford 3000 khoảng 2.000 từ, có cả cụm từ"
+    },
+    "zero_to_talk": {
+      "name": "Từ số 0 đến giao tiếp",
+      "description": "Từ cốt lõi cho giao tiếp hằng ngày, dành cho người mới"
+    },
+    "basic-english-850": {
+      "name": "Basic English 850",
+      "description": "850 từ cơ bản của C. K. Ogden: hành động, sự vật và tính chất"
+    },
+    "english-2818": {
+      "name": "NGSL 2818",
+      "description": "2.818 từ tiếng Anh thông dụng"
+    },
+    "voa": {
+      "name": "Từ cơ bản VOA",
+      "description": "Từ cơ bản trong Special English của VOA"
+    },
+    "awl": {
+      "name": "Từ vựng học thuật (AWL)",
+      "description": "570 từ hay gặp nhất trong tiếng Anh học thuật, từ phổ biến xếp trước"
+    },
+    "cefr-c1": {
+      "name": "Từ vựng CEFR C1",
+      "description": "Từ trình độ C1, theo Octanove Vocabulary Profile (CC BY-SA 4.0)"
+    },
+    "cefr-c2": {
+      "name": "Từ vựng CEFR C2",
+      "description": "Từ trình độ C2, theo Octanove Vocabulary Profile (CC BY-SA 4.0)"
+    },
+    "TOEIC": {
+      "name": "Từ vựng TOEIC",
+      "description": "Từ TOEIC thông dụng"
+    },
+    "toeic-3500": {
+      "name": "TOEIC 3500 từ",
+      "description": "Từ TOEIC, nhiều gấp đôi bộ TOEIC, xếp theo bảng chữ cái"
+    },
+    "ielts": {
+      "name": "IELTS",
+      "description": "Từ IELTS hay gặp, thứ tự ngẫu nhiên, không có từ cơ bản"
+    },
+    "ielts_order": {
+      "name": "IELTS đầy đủ, theo thứ tự",
+      "description": "Danh sách IELTS đầy đủ nhất, có từ cơ bản, xếp từ A đến Z"
+    },
+    "ielts_disorder": {
+      "name": "IELTS đầy đủ, xáo trộn",
+      "description": "Danh sách IELTS đầy đủ nhất, có từ cơ bản, thứ tự ngẫu nhiên"
+    },
+    "ielts-phrases": {
+      "name": "Cụm từ IELTS",
+      "description": "Cụm từ hay dùng cho cả bốn kỹ năng IELTS, xếp theo bảng chữ cái"
+    },
+    "ielts-reading-words": {
+      "name": "Từ IELTS Reading",
+      "description": "801 từ hay gặp nhất trong IELTS Reading, từ phổ biến xếp trước"
+    },
+    "ielts-reading-test-points": {
+      "name": "Từ khoá IELTS Reading",
+      "description": "Từ hay gặp trong IELTS Reading và từ đồng nghĩa"
+    },
+    "ielts-reading-topics": {
+      "name": "Từ IELTS Reading theo chủ đề",
+      "description": "Xếp theo chủ đề rồi theo họ từ"
+    },
+    "IELTS_tinglichangjing": {
+      "name": "IELTS Listening theo tình huống",
+      "description": "Từ theo các tình huống trong IELTS Listening"
+    },
+    "toefl": {
+      "name": "TOEFL",
+      "description": "Từ TOEFL hay gặp, thứ tự ngẫu nhiên"
+    },
+    "toefl-order": {
+      "name": "TOEFL, A đến Z",
+      "description": "Từ TOEFL hay gặp, xếp theo bảng chữ cái"
+    },
+    "toefl-writing": {
+      "name": "Từ cho TOEFL Writing",
+      "description": "Từ nối, động từ lập luận, tính từ đánh giá và chủ đề thường gặp"
+    },
+    "sat": {
+      "name": "SAT",
+      "description": "Từ vựng cho kỳ thi SAT"
+    },
+    "act-words": {
+      "name": "ACT",
+      "description": "Từ cốt lõi cho kỳ thi ACT"
+    },
+    "gre": {
+      "name": "GRE",
+      "description": "Từ vựng GRE"
+    },
+    "gre3000": {
+      "name": "GRE 3000",
+      "description": "Từ GRE cốt lõi, thứ tự ngẫu nhiên"
+    },
+    "gmat": {
+      "name": "GMAT",
+      "description": "Từ vựng GMAT"
+    },
+    "ket": {
+      "name": "KET",
+      "description": "Từ vựng KET 2021"
+    },
+    "pet-2024": {
+      "name": "PET-2024",
+      "description": "Từ vựng Cambridge PET 2024"
+    },
+    "fce-words": {
+      "name": "Từ cốt lõi FCE",
+      "description": "Từ cho Cambridge B2 First, xếp theo bảng chữ cái"
+    },
+    "bec2": {
+      "name": "Tiếng Anh thương mại",
+      "description": "Từ tiếng Anh thương mại thông dụng, gần giống bộ BEC"
+    },
+    "bec3": {
+      "name": "BEC",
+      "description": "Từ BEC thông dụng"
+    },
+    "bec-preliminary": {
+      "name": "BEC Preliminary",
+      "description": "Từ cho BEC Preliminary, xếp theo bảng chữ cái"
+    },
+    "bec-vantage": {
+      "name": "BEC Vantage",
+      "description": "Từ cho BEC Vantage, xếp theo bảng chữ cái"
+    },
+    "bec-higher": {
+      "name": "BEC Higher",
+      "description": "Từ cho BEC Higher, xếp theo bảng chữ cái"
+    },
+    "phrasal-verbs-core": {
+      "name": "Cụm động từ thiết yếu",
+      "description": "Phrasal verb hay dùng, xếp theo chủ đề và động từ chính"
+    },
+    "golden-collocations": {
+      "name": "Kết hợp từ thiết yếu",
+      "description": "Collocation động từ + danh từ, tính từ + danh từ"
+    },
+    "confusable-words-pairs": {
+      "name": "Cặp từ dễ nhầm",
+      "description": "Các cặp từ gần giống nhau đặt cạnh nhau"
+    },
+    "word-roots-families": {
+      "name": "Họ từ theo gốc Latinh và Hy Lạp",
+      "description": "Từ vựng xếp theo 25 gốc từ hay gặp"
+    },
+    "travel-survival-english": {
+      "name": "Tiếng Anh du lịch",
+      "description": "473 từ về sân bay, khách sạn, ăn uống, đi lại và tình huống khẩn cấp"
+    },
+    "study-abroad-campus-life": {
+      "name": "Du học và đời sống sinh viên",
+      "description": "478 từ về môn học, nhà ở, ngân hàng, sinh hoạt và thực tập"
+    },
+    "health-clinic-fitness": {
+      "name": "Sức khoẻ, khám bệnh, thể hình",
+      "description": "393 từ về triệu chứng, phòng khám, thuốc, bảo hiểm, dinh dưỡng và tập luyện"
+    },
+    "job-interview-career": {
+      "name": "Phỏng vấn và sự nghiệp",
+      "description": "307 cách nói khi giới thiệu bản thân, phỏng vấn và làm việc"
+    },
+    "global-media-idioms": {
+      "name": "Báo chí và thành ngữ",
+      "description": "505 từ và thành ngữ hay gặp trong báo chí, podcast quốc tế"
+    },
+    "sports-outdoor-gaming-english": {
+      "name": "Thể thao, ngoài trời, game",
+      "description": "296 từ về bóng rổ, bóng đá, F1, leo núi, cắm trại và game"
+    },
+    "finance-accounting-core": {
+      "name": "Tài chính và kế toán",
+      "description": "545 từ về báo cáo tài chính, định giá, thị trường và rủi ro"
+    },
+    "legal-contracts-compliance": {
+      "name": "Hợp đồng và pháp lý",
+      "description": "391 từ về điều khoản, sở hữu trí tuệ, dữ liệu cá nhân và tuân thủ"
+    },
+    "cross-border-ecommerce": {
+      "name": "Thương mại điện tử xuyên biên giới",
+      "description": "327 từ về cửa hàng, quảng cáo, chuỗi cung ứng và Amazon FBA"
+    },
+    "product-design-growth": {
+      "name": "Thiết kế và phát triển sản phẩm",
+      "description": "441 từ về nghiên cứu UX, thiết kế tương tác và tăng trưởng"
+    },
+    "academic-paper-writing": {
+      "name": "Viết bài nghiên cứu",
+      "description": "474 từ và cách nói về cấu trúc, phương pháp, thí nghiệm và phản biện"
+    },
+    "medical-english": {
+      "name": "Tiếng Anh y khoa",
+      "description": "Bệnh, giải phẫu, thuốc và xét nghiệm, xếp theo bảng chữ cái"
+    },
+    "biomedical-terms": {
+      "name": "Tiếng Anh y sinh",
+      "description": "Thuật ngữ y sinh"
+    },
+    "aviation": {
+      "name": "Tiếng Anh hàng không",
+      "description": "Từ về hàng không, du lịch, sân bay, an ninh, dịch vụ và hải quan"
+    },
+    "coder": {
+      "name": "Từ thông dụng cho lập trình viên",
+      "description": "Các từ lập trình viên hay gặp"
+    },
+    "ai-llm-agent": {
+      "name": "Từ vựng AI, LLM và Agent",
+      "description": "Thuật ngữ về mô hình ngôn ngữ lớn, agent, RAG, suy luận và an toàn"
+    },
+    "ai-machine-learning": {
+      "name": "AI: học máy",
+      "description": "Thuật ngữ học máy thông dụng"
+    },
+    "cet4": {
+      "name": "CET-4",
+      "description": "Từ hay gặp của kỳ thi tiếng Anh cấp 4 ở Trung Quốc, không có từ cơ bản"
+    },
+    "cet6": {
+      "name": "CET-6",
+      "description": "Từ hay gặp của kỳ thi tiếng Anh cấp 6 ở Trung Quốc"
+    },
+    "4000_Essential_English_Words1": {
+      "name": "Essential Words (nghĩa tiếng Anh)",
+      "description": "Từ trong 4000 Essential English Words, giải nghĩa bằng tiếng Anh"
+    },
+    "4000_Essential_English_Words2": {
+      "name": "Essential Words (câu ví dụ)",
+      "description": "Từ trong 4000 Essential English Words, phần nghĩa là một câu ví dụ tiếng Anh"
+    },
+    "longman_communication_3000_words": {
+      "name": "Longman Communication 3000",
+      "description": "3.000 từ hay dùng nhất khi nói và viết, có từ cơ bản, xếp theo bảng chữ cái"
+    },
+    "top_2000_English_Words": {
+      "name": "2.000 từ thông dụng nhất",
+      "description": "Từ phổ biến nhất xếp trước"
+    },
+    "top_1500_nouns_Words": {
+      "name": "1.500 danh từ thông dụng nhất",
+      "description": "Danh từ phổ biến nhất xếp trước"
+    },
+    "top_1000_verb_Words": {
+      "name": "1.000 động từ thông dụng nhất",
+      "description": "Động từ phổ biến nhất xếp trước"
+    },
+    "top_500_Adj_Words": {
+      "name": "500 tính từ thông dụng nhất",
+      "description": "Tính từ phổ biến nhất xếp trước"
+    },
+    "top_250_Adv_Words": {
+      "name": "250 trạng từ thông dụng nhất",
+      "description": "Trạng từ phổ biến nhất xếp trước"
+    },
+    "top_60_Pronouns": {
+      "name": "60 đại từ thông dụng nhất",
+      "description": "Đại từ phổ biến nhất xếp trước"
+    },
+    "top_50_Prepositions": {
+      "name": "50 giới từ thông dụng nhất",
+      "description": "Giới từ phổ biến nhất xếp trước"
+    },
+    "suffix word": {
+      "name": "Hậu tố thường gặp",
+      "description": "126 hậu tố, mỗi mục là ba từ có hậu tố đó, giải nghĩa bằng tiếng Anh"
+    },
+    "word roots1": {
+      "name": "Gốc từ và tiền tố thường gặp",
+      "description": "369 nhóm gốc từ và tiền tố, giải nghĩa bằng tiếng Anh"
+    },
+    "SATen": {
+      "name": "SAT (nghĩa tiếng Anh)",
+      "description": "Từ SAT, giải nghĩa bằng tiếng Anh"
+    },
+    "Categorized_TOEFL_Vocabulary_by_Zhanghongyan": {
+      "name": "TOEFL theo chủ đề, Zhang Hongyan",
+      "description": "Từ TOEFL xếp theo chủ đề, bản 2021"
+    },
+    "python-builtin": {
+      "name": "Python: Built-in",
+      "description": "Hàm có sẵn của Python"
+    },
+    "python-array": {
+      "name": "Python: array",
+      "description": "Phương thức và thuộc tính hay dùng của array"
+    },
+    "python-date": {
+      "name": "Python: date",
+      "description": "Phương thức và thuộc tính hay dùng của date"
+    },
+    "python-file": {
+      "name": "Python: file",
+      "description": "Phương thức và thuộc tính hay dùng của file"
+    },
+    "python-class": {
+      "name": "Python: class",
+      "description": "Phương thức và thuộc tính hay dùng của class"
+    },
+    "python-set": {
+      "name": "Python: set",
+      "description": "Phương thức và thuộc tính hay dùng của set"
+    },
+    "python-math": {
+      "name": "Python: math",
+      "description": "Phương thức và thuộc tính hay dùng của math"
+    },
+    "python-string": {
+      "name": "Python: string",
+      "description": "Phương thức và thuộc tính hay dùng của string"
+    },
+    "python-system": {
+      "name": "Python: system",
+      "description": "Phương thức và thuộc tính hay dùng của system"
+    },
+    "linuxCommand": {
+      "name": "Lệnh Linux",
+      "description": "Tên các lệnh hay dùng, xếp theo bảng chữ cái"
+    },
+    "csharpString": {
+      "name": "C#: String API",
+      "description": "Phương thức hay dùng của C# String"
+    },
+    "csharpList": {
+      "name": "C#: List API",
+      "description": "Phương thức hay dùng của C# List"
+    },
+    "go_keyword": {
+      "name": "Go: từ khoá",
+      "description": "Từ khoá của Go"
+    },
+    "go_builtin": {
+      "name": "Go: hàm và kiểu có sẵn",
+      "description": "Hàm và kiểu có sẵn của Go"
+    },
+    "SoundSfxKey": {
+      "name": "Âm thanh game: UCS SubCategory",
+      "description": "Từ về hiệu ứng âm thanh trong game"
+    },
+    "SoundSfxKey2": {
+      "name": "Âm thanh game: UCS Category",
+      "description": "Từ về hiệu ứng âm thanh trong game"
+    },
+    "japanese002": {
+      "name": "N5 (nghĩa tiếng Anh)",
+      "description": "Có nghĩa tiếng Anh"
+    },
+    "japanese003": {
+      "name": "N4 (nghĩa tiếng Anh)",
+      "description": "Có nghĩa tiếng Anh"
+    },
+    "japanese004": {
+      "name": "N3 (nghĩa tiếng Anh)",
+      "description": "Có nghĩa tiếng Anh"
+    },
+    "japanese005": {
+      "name": "N2 (nghĩa tiếng Anh)",
+      "description": "Có nghĩa tiếng Anh"
+    },
+    "japanese006": {
+      "name": "N1 (nghĩa tiếng Anh)",
+      "description": "Có nghĩa tiếng Anh"
+    },
+    "common5000": {
+      "name": "5.000 từ thông dụng nhất",
+      "description": "5.000 từ hay gặp nhất trong kho ngữ liệu COCA"
+    }
+  },
+  "labels": {
+    "中小学": "Phổ thông (TQ)",
+    "小学": "Tiểu học",
+    "初中": "THCS",
+    "高中": "THPT",
+    "四六级 · 考研": "Đại học (TQ)",
+    "四六级": "CET",
+    "考研": "Thi cao học TQ",
+    "专四专八": "TEM",
+    "专升本 · 自考": "Thi liên thông, tự học",
+    "公共英语": "PETS",
+    "其他考试": "Kỳ thi khác",
+    "大学教材": "Giáo trình đại học",
+    "雅思 · 托福": "IELTS · TOEFL",
+    "雅思": "IELTS",
+    "托福": "TOEFL",
+    "高频": "Hay gặp",
+    "{n} 次": "{n} lần",
+    "按考过的次数分": "Theo số lần xuất hiện",
+    "雅思听力词汇 {n} 天": "IELTS Listening trong {n} ngày",
+    "第 {n} 天": "Ngày {n}",
+    "第 {n} 章": "Chương {n}",
+    "听力": "Nghe",
+    "商务 · 托业": "Thương mại · TOEIC",
+    "多邻国": "Duolingo",
+    "多邻国分级词汇": "Duolingo theo cấp độ",
+    "CEFR 词汇": "Từ vựng CEFR",
+    "日常英语": "Tiếng Anh hằng ngày",
+    "常用词": "Từ thông dụng",
+    "超频单词": "Từ rất thông dụng",
+    "按词性分的高频词": "Từ hay gặp theo từ loại",
+    "全部": "Tất cả",
+    "名词": "Danh từ",
+    "动词": "Động từ",
+    "形容词": "Tính từ",
+    "副词": "Trạng từ",
+    "代词": "Đại từ",
+    "介词": "Giới từ",
+    "第一册": "Quyển 1",
+    "第二册": "Quyển 2",
+    "第三册": "Quyển 3",
+    "第四册": "Quyển 4",
+    "第五册": "Quyển 5",
+    "第六册": "Quyển 6",
+    "上册": "Quyển 1",
+    "下册": "Quyển 2",
+    "分级阅读": "Đọc theo cấp độ",
+    "词根词缀": "Gốc từ và phụ tố",
+    "专业词汇": "Chuyên ngành",
+    "编程": "Lập trình",
+    "关键字": "Từ khoá",
+    "内建函数": "Hàm có sẵn",
+    "小写": "Chữ thường",
+    "大写": "Chữ hoa",
+    "少儿编程": "Lập trình cho trẻ em",
+    "日语": "Tiếng Nhật",
+    "中文释义": "Nghĩa tiếng Trung",
+    "英文释义": "Nghĩa tiếng Anh",
+    "其他语言": "Ngôn ngữ khác",
+    "德语": "Tiếng Đức",
+    "哈萨克语": "Tiếng Kazakh",
+    "印尼语": "Tiếng Indonesia",
+    "日语单词": "Từ tiếng Nhật",
+    "日语高频单词": "Từ tiếng Nhật hay gặp",
+    "短语 · 句型": "Cụm từ và mẫu câu",
+    "生活 · 场景": "Tình huống đời sống",
+    "课本从 {n} 年秋季起陆续换新。拿不准是哪一版，就点开和课本对一对开头几个词。": "Đây là từ vựng theo sách giáo khoa Trung Quốc, được đổi mới dần từ mùa thu {n}.",
+    "三年级起点": "Từ lớp 3",
+    "一年级起点": "Từ lớp 1",
+    "九年级": "Lớp 9",
+    "必修 {n}": "Bắt buộc {n}",
+    "选修 {n}": "Tự chọn {n}",
+    "选必 {n}": "Chọn lọc {n}",
+    "其他": "Khác",
+    "专业英语": "Tiếng Anh chuyên ngành",
+    "基础": "Cơ bản",
+    "基础词汇": "Từ cơ bản",
+    "大学英语": "Tiếng Anh đại học",
+    "生物": "Sinh học",
+    "航空": "Hàng không",
+    "课外词汇": "Từ ngoài sách",
+    "通用": "Chung",
+    "机考SAT": "SAT trên máy",
+    "真题词汇": "Từ trong đề thật",
+    "英语写作": "Viết",
+    "职场实战": "Công việc",
+    "短语搭配": "Cụm từ và kết hợp từ",
+    "口语": "Khẩu ngữ",
+    "易混辨析": "Từ dễ nhầm",
+    "牛津版": "Oxford",
+    "云原生": "Cloud-native"
+  }
+}

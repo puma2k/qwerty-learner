@@ -76,7 +76,7 @@ const getTime = ({ progress, text }: ArticleItem) => progress?.usedAt ?? text?.c
 /** The articles in the order of the list, those of the user before those of the library. */
 export function useArticleList({ texts, progress, picks }: ArticleListData) {
   const { t, i18n } = useTranslation()
-  const isEnglish = i18n.language === 'en'
+  const isEnglish = i18n.language !== 'zh'
   const [kind, setKind] = useState(readKind)
   const [isAllShown, setIsAllShown] = usePageMemory('articles/all', false)
   // It is still there after a look at one of the results.

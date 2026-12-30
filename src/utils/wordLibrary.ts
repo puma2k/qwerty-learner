@@ -1,3 +1,4 @@
+import { isVietnamese, translateWords } from '@/i18n/vietnamese'
 import { getForms } from '@/resources/wordForms'
 import type { Word } from '@/typings'
 import { fetchJson } from '@/utils/wordListFetcher'
@@ -39,6 +40,8 @@ export async function lookUpWord(text: string): Promise<LibraryWord | undefined>
     const words = await loadLetter(form[0] ?? '')
     if (!Object.prototype.hasOwnProperty.call(words, form)) continue
     const [name, trans, usphone, ukphone] = words[form]
-    return { word: { name, trans, usphone, ukphone }, ...(form === key ? {} : { from: name }) }
+    const word = { name, trans, usphone, ukphone }
+    const [shown] = isVietnamese() ? await translateWords([word]).catch(() => [word]) : [word]
+    return { word: shown, ...(form === key ? {} : { from: name }) }
   }
 }

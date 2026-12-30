@@ -1,0 +1,1904 @@
+{
+  "app": {
+    "pageTitle": "Qwerty Learner tiếng Việt — Học từ vựng và luyện gõ tiếng Anh"
+  },
+  "chapter": {
+    "name": "Chương {{number}}"
+  },
+  "common": {
+    "close": "Đóng",
+    "closeDialog": "Đóng cửa sổ",
+    "wordCount": "{{total}} từ",
+    "retry": "Thử lại",
+    "backToPractice": "Quay lại luyện tập",
+    "previous": "Trước",
+    "next": "Tiếp",
+    "playPronunciation": "Nghe phát âm",
+    "pronunciationFailed": "Không tải được phát âm. Hãy kiểm tra kết nối mạng",
+    "pageFailed": "Không tải được trang này",
+    "pageFailedDetail": "Kiểm tra kết nối mạng rồi tải lại trang. Dữ liệu luyện tập của bạn vẫn an toàn.",
+    "reload": "Tải lại",
+    "goPractice": "Đi luyện tập"
+  },
+  "donate": {
+    "reasons": {
+      "lead": "Qwerty là mã nguồn mở, phi lợi nhuận.",
+      "receipt": {
+        "detail": "Tác giả gốc duy trì miễn phí và tự trả tiền máy chủ. Ủng hộ của bạn giúp người học sau vẫn trả ¥0.",
+        "thanks": "Hoá đơn của người học tiếp theo vẫn là ¥0.\nTrong đó có phần của bạn.",
+        "about": "Mã nguồn mở · Phi lợi nhuận",
+        "words": "{{words, number}} từ",
+        "free": "¥0",
+        "membership": "Phí thành viên",
+        "ads": "Quảng cáo đã xem",
+        "noAds": "0",
+        "server": "Máy chủ",
+        "developer": "Tác giả trả",
+        "total": "Bạn trả",
+        "note": "Nhờ bạn ủng hộ, người học sau vẫn trả ¥0."
+      },
+      "server": {
+        "detail": "Tác giả gốc duy trì miễn phí và tự trả tiền máy chủ. Ủng hộ của bạn giúp trang tiếp tục chạy.",
+        "thanks": "Ủng hộ của bạn được dùng cho máy chủ trước tiên.\nBức tranh này vẽ riêng cho bạn. Lần sau có thể khác.",
+        "running": "Qwerty đang chạy, ngày thứ {{days, number}}"
+      },
+      "light": {
+        "detail": "Tác giả gốc duy trì miễn phí và tự trả tiền máy chủ. Thêm một người ủng hộ, đèn sáng lâu thêm một chút.",
+        "thanks": "Ngọn đèn dành cho bạn đã sáng.\nBức tranh này vẽ riêng cho bạn. Lần sau có thể khác.",
+        "label": "Ngọn đèn này dành cho bạn"
+      },
+      "again": {
+        "title": "Từ lần bạn ủng hộ, Qwerty đã miễn phí thêm {{days, number}} ngày.",
+        "titleToday": "Cảm ơn bạn đã ủng hộ. Ngọn đèn của bạn vẫn sáng.",
+        "detail": "Cảm ơn bạn. Nếu muốn, bạn có thể thắp thêm một ngọn đèn cho thị trấn.",
+        "detailToday": "Qwerty vẫn là mã nguồn mở, phi lợi nhuận, và tác giả gốc vẫn tự trả tiền máy chủ.",
+        "thanks": "Thật vui vì có bạn.\nBức tranh này vẽ riêng cho bạn. Lần sau có thể khác."
+      }
+    },
+    "manual": {
+      "title": "Thắp một ngọn đèn cho thị trấn"
+    },
+    "scenes": {
+      "dictionary": {
+        "title": "Bạn đã học xong {{name}}"
+      },
+      "words": {
+        "title": "{{words, number}} từ đã thắp sáng một thị trấn"
+      },
+      "streak": {
+        "title": "{{streak}} ngày liên tiếp"
+      },
+      "days": {
+        "title": "Ngày luyện tập thứ {{days, number}}"
+      },
+      "accuracy": {
+        "title": "Độ chính xác tăng {{gain}} điểm"
+      },
+      "speed": {
+        "title": "Nhanh hơn {{gain}}%"
+      },
+      "perfect": {
+        "title": "Không sai một lỗi nào"
+      },
+      "chapters": {
+        "title": "Đã xong {{chapters, number}} chương"
+      },
+      "sentences": {
+        "title": "{{sentences, number}} câu đã thắp sáng một thị trấn"
+      },
+      "sentenceDays": {
+        "title": "Ngày luyện tập thứ {{days, number}}"
+      },
+      "perfectSentences": {
+        "title": "Không sai một lỗi nào"
+      },
+      "sentenceSteps": {
+        "title": "Đã xong {{sentences, number}} câu"
+      },
+      "article": {
+        "title": "Bạn đã gõ xong cả một bài"
+      }
+    },
+    "chooseAmount": "Chọn số tiền",
+    "custom": "Tuỳ ý",
+    "changeAmount": "Đổi",
+    "amounts": {
+      "standard": "¥{{amount}} giúp máy chủ chạy thêm {{days}} ngày",
+      "special": "¥{{amount}} giúp máy chủ chạy thêm {{days}} ngày, tặng tranh đặc biệt",
+      "custom": "Nhập số tiền khi thanh toán. ¥{{perDay}} chạy máy chủ được một ngày"
+    },
+    "alipay": "Alipay",
+    "weChat": "WeChat",
+    "later": "Để sau",
+    "confirm": "Tôi đã ủng hộ",
+    "mute": "Không nhắc trong {{days}} ngày",
+    "thanks": "Đèn đã sáng. Cảm ơn bạn!",
+    "saveCard": "Lưu tranh",
+    "done": "Xong",
+    "openCard": "Xem tranh của tôi",
+    "hint": "Thanh toán xong, bạn nhận một bức tranh để giữ. Mỗi lần có thể khác nhau.",
+    "goodbye": "Không sao. Thị trấn vẫn để đèn chờ bạn.",
+    "picture": "Tranh kỷ niệm",
+    "saveFailed": "Chưa lưu được tranh. Vui lòng thử lại.",
+    "longPress": "Nhấn giữ bức tranh để lưu.",
+    "cardSaved": "Đã lưu. Nếu không thấy trong thư viện ảnh, hãy nhấn giữ bức tranh.",
+    "phone": {
+      "payWithAlipay": "Trả ¥{{amount}} bằng Alipay",
+      "openAlipay": "Mở Alipay rồi nhập số tiền",
+      "weChat": "Không thể thanh toán WeChat trực tiếp trên điện thoại này. Hãy sao chép liên kết, mở trên máy tính rồi quét mã.",
+      "scan": "Hoặc quét bằng điện thoại khác:",
+      "otherBrowser": "Nếu Alipay không mở, hãy mở trang này bằng trình duyệt của điện thoại.",
+      "payWithWeChat": "Trả bằng WeChat",
+      "useAlipay": "Dùng Alipay",
+      "useWeChat": "Chuyển sang WeChat",
+      "paid": "Tôi đã thanh toán",
+      "notYet": "Chưa, quay lại thanh toán",
+      "askTitle": "Bạn đã thanh toán chưa?",
+      "askDetail": "Nếu rồi, chúng tôi sẽ vẽ tặng bạn một bức tranh.",
+      "weChatTitle": "Trả ¥{{amount}} bằng WeChat",
+      "alipayTitle": "Trả ¥{{amount}} bằng Alipay",
+      "alipayTitleCustom": "Trả bằng Alipay",
+      "codeLabel": "Qwerty Learner · ¥{{amount}}",
+      "saveCode": "Lưu mã",
+      "codeFailed": "Không tải được mã.\nHãy kiểm tra kết nối mạng.",
+      "stepSave": "Bấm nút bên dưới để lưu mã vào thư viện ảnh",
+      "stepSaveInMenu": "Bấm nút bên dưới rồi chọn “Lưu hình ảnh”",
+      "stepPress": "Nhấn giữ mã ở trên để lưu",
+      "stepSaved": "Đã lưu. Nếu không thấy trong thư viện ảnh, hãy nhấn giữ mã ở trên",
+      "stepScan": "Trong WeChat, mở Quét, chọn Album rồi chọn ảnh này",
+      "stepReturn": "Quay lại đây để nhận tranh",
+      "copyDetail": "WeChat không mở được Alipay. Hãy sao chép liên kết và mở bằng trình duyệt của điện thoại. Liên kết dẫn tới Alipay để trả ¥{{amount}}.",
+      "copyDetailCustom": "WeChat không mở được Alipay. Hãy sao chép liên kết và mở bằng trình duyệt của điện thoại, rồi nhập số tiền trong Alipay.",
+      "copy": "Sao chép liên kết",
+      "copied": "Đã sao chép. Hãy mở trong trình duyệt",
+      "copyFailed": "Chưa sao chép được. Nhấn giữ để chọn liên kết này:"
+    },
+    "yuan": "<unit>¥</unit>{{amount}}",
+    "scanWith": "Quét bằng {{name}}"
+  },
+  "footer": {
+    "vscodeDescription": "Dự án gốc có tiện ích cho VS Code. Bật lên bằng một cú nhấp trong bất kỳ tệp nào và luyện bất cứ lúc nào. Từ hiện ở thanh trạng thái, tiện ích giữ lại phím bạn gõ nên tệp đang mở không bị thay đổi.",
+    "vscodeGithub": "Dự án GitHub",
+    "vscodeMarketplace": "Marketplace",
+    "communityJoin": "Trong nhóm người dùng (tiếng Trung), bạn có thể trò chuyện với nhà phát triển, chia sẻ trải nghiệm, góp ý và biết sớm các bản cập nhật.",
+    "redBookFollow": "Theo dõi dự án gốc trên Xiaohongshu để xem tin mới và chia sẻ góp ý.",
+    "redBookScan": "Trong Xiaohongshu, mở “Tôi”, chạm menu ở góc trên bên trái rồi chọn Quét",
+    "vscodeTitle": "Tiện ích VS Code",
+    "communityTitle": "Cộng đồng người dùng",
+    "redBookTitle": "Cộng đồng Xiaohongshu",
+    "links": {
+      "about": "Giới thiệu Qwerty Learner",
+      "redBook": "Xiaohongshu",
+      "community": "Nhóm WeChat",
+      "vsc": "Tiện ích VS Code",
+      "donate": "Ủng hộ",
+      "email": "Email",
+      "friendLinks": "Liên kết bạn bè"
+    },
+    "communityScan": "Quét bằng WeChat và ghi chú qwerty khi kết bạn",
+    "about": "Qwerty Learner là dự án mã nguồn mở, mong mang đến một công cụ luyện gõ chất lượng và đáng tin cậy.",
+    "communityInvite": "Góp ý của bạn là động lực để dự án tốt hơn. Hãy tham gia nhóm và cùng xây dựng Qwerty Learner!",
+    "communityThanks": "Một lần nữa cảm ơn bạn đã ủng hộ!",
+    "redBookInvite": "Góp ý của bạn là động lực để dự án tốt hơn. Hãy theo dõi Xiaohongshu của dự án gốc!"
+  },
+  "analysis": {
+    "title": "Thống kê",
+    "empty": "Chưa có dữ liệu luyện tập",
+    "emptyDetail": "Hoàn thành một chương, một nhóm câu hoặc một bài đọc để xem quá trình luyện, tốc độ và độ chính xác ở đây.",
+    "loading": "Đang đọc dữ liệu luyện tập…",
+    "loadFailedDetail": "Hãy tải lại trang để thử lại.",
+    "seconds": "{{value}} giây",
+    "weekdays": ["T2", "T3", "T4", "T5", "T6", "T7", "CN"],
+    "groups": {
+      "words": "Từ vựng",
+      "practice": "Luyện tập",
+      "speed": "Tốc độ",
+      "keyboard": "Bàn phím",
+      "sentences": "Câu",
+      "articles": "Bài đọc"
+    },
+    "dotsLabel": "Mỗi chấm là một từ bạn đã luyện",
+    "stage": {
+      "0": "Cần ôn",
+      "1": "Đang học",
+      "2": "Đã thuộc"
+    },
+    "stageDetail": {
+      "0": "Chưa gõ đúng lại vào một ngày sau đó, hoặc vừa gõ sai",
+      "1": "Đã đúng lại vào một ngày sau đó nhưng chưa thuộc",
+      "2": "Đúng lại lần lượt sau ít nhất 1, 2, 4 và 7 ngày"
+    },
+    "words": {
+      "title": "Số từ đã luyện: {{total}}",
+      "remembered": "{{total}} từ đã đúng lại vào một ngày sau đó. ",
+      "note": "Mỗi chấm là một từ, xếp theo thứ tự bạn luyện lần đầu.",
+      "stages": "Một từ được tính là thuộc khi bạn gõ đúng ngay lần lượt sau ít nhất 1, 2, 4 và 7 ngày. Gõ sai hoặc xem đáp án sẽ tính lại từ đầu. Gõ khi đang nhìn thấy từ và trả lời trên thẻ cũng được tính."
+    },
+    "totals": {
+      "letters": "Số chữ đã gõ",
+      "time": "Thời gian các lượt đã xong",
+      "hours": "giờ",
+      "minutes": "phút",
+      "clean": "Từ chưa từng gõ sai"
+    },
+    "growth": {
+      "title": "Vốn từ tăng dần",
+      "added": "Từ mới trong 4 tuần qua: {{total}}",
+      "note": "Lớp dưới là những từ đã đúng lại vào một ngày sau đó.",
+      "tip": "{{date}}\nĐã luyện: {{total}}\nĐang học: {{learning}}, đã thuộc: {{remembered}}"
+    },
+    "recall": {
+      "title": "Sau {{gap}}, vẫn đúng {{share}}",
+      "note": "Tỉ lệ gõ đúng ngay sau vài ngày không gặp từ, dù nhìn chữ hay gõ từ trí nhớ.",
+      "gaps": ["1 ngày", "2 đến 3 ngày", "4 đến 7 ngày", "8 đến 15 ngày", "16 đến 30 ngày", "hơn một tháng"],
+      "shortGaps": ["1 ng", "2–3 ng", "4–7 ng", "8–15 ng", "16–30 ng", "30+ ng"],
+      "tip": "Sau {{gap}}\n{{share}} trong {{total}} lần đúng ngay"
+    },
+    "chapters": {
+      "title": "Các bộ từ của bạn",
+      "note": "Mỗi ô là một chương. Màu càng đậm, càng nhiều từ đúng ngay. Bấm vào ô để luyện.",
+      "count": "{{done}} / {{total}} chương",
+      "unfinished": "Chưa hoàn thành",
+      "share": "Đúng ngay {{share}} số từ",
+      "showAll": "Xem cả {{total}}"
+    },
+    "calendar": {
+      "label": "Lịch luyện tập, dùng phím mũi tên để chọn ngày",
+      "labelOnPhone": "Lịch luyện tập, chạm vào một ngày để xem",
+      "none": "Không luyện"
+    },
+    "day": {
+      "today": "Hôm nay",
+      "words": "Số từ: {{total}}",
+      "minutes": ", {{total}} phút trong các lượt đã xong",
+      "review": "{{name}} (ôn tập)",
+      "chapters": "{{name}}, {{total}} chương",
+      "mistakes": "Gõ sai",
+      "sentences": "Số câu: {{total}}",
+      "articleLines": "câu trong bài đọc: {{total}}",
+      "textMinutes": ", {{total}} phút"
+    },
+    "practice": {
+      "title": "Số ngày có luyện: {{total}}",
+      "note": "Từ {{date}}.",
+      "recent": " Trong 7 ngày qua: {{days}} ngày.",
+      "range": "Khoảng thời gian",
+      "pastYear": "Một năm qua"
+    },
+    "hours": {
+      "mostly": "Bạn thường luyện từ {{start}} đến {{end}}",
+      "most": "Khung giờ luyện nhiều nhất: {{start}} đến {{end}}",
+      "note": "{{share}} số chữ được gõ trong khung giờ này. Vòng tròn càng lớn, gõ càng nhiều.",
+      "letters": "Số chữ đã gõ: {{total}}"
+    },
+    "speed": {
+      "empty": "Tốc độ và độ chính xác",
+      "emptyNote": "Luyện thêm vài tuần, tiến bộ của bạn sẽ hiện ở đây.",
+      "faster": "Nhanh hơn lúc đầu {{value}} WPM",
+      "recent": "Tốc độ gần đây: {{value}} WPM",
+      "change": "Trung bình {{first}} trong {{weeks}} tuần đầu, {{recent}} trong {{weeks}} tuần gần nhất. ",
+      "note": "WPM là số từ mỗi phút, giống ở trang kết quả.",
+      "weekly": "Tốc độ theo tuần",
+      "best": "Tuần tốt nhất đạt {{value}} WPM. Không tính tuần có dưới 20 từ.",
+      "onComputer": " Chỉ tính phần gõ trên máy tính.",
+      "onPhone": " Chỉ tính phần gõ trên điện thoại.",
+      "week": "Tuần từ {{date}}"
+    },
+    "accuracy": {
+      "title": "Độ chính xác",
+      "better": "Độ chính xác của bạn đã tăng",
+      "betterToo": "Độ chính xác cũng tăng",
+      "note": "Trung bình {{first}} trong {{weeks}} tuần đầu, {{recent}} trong {{weeks}} tuần gần nhất."
+    },
+    "pairs": {
+      "title": "Cặp nhanh nhất: {{fast}}, chậm nhất: {{slow}}",
+      "note": "Thời gian thường mất từ chữ đầu đến chữ sau.",
+      "fast": "Nhanh nhất",
+      "slow": "Chậm nhất"
+    },
+    "pauses": {
+      "title": "Bạn hay khựng lại giữa các từ này",
+      "note": "Vạch càng dài, dừng càng lâu. Chỉ tính từ dài đã luyện ít nhất hai lần.",
+      "tip": "Trung bình {{time}}"
+    },
+    "hands": {
+      "0": "tay trái, ngón ",
+      "1": "tay phải, ngón "
+    },
+    "fingers": ["út", "áp út", "giữa", "trỏ", "trỏ", "giữa", "áp út", "út"],
+    "keys": {
+      "mode": "Nội dung hiển thị trên bàn phím",
+      "missRate": "Lỗi",
+      "time": "Phím chậm",
+      "missed": "Phím hay gõ sai nhất: {{letter}}",
+      "missedNote": "Khoảng {{total}} trên 100 lần bị sai. ",
+      "missedFinger": "Theo cách gõ 10 ngón, ngón hay trượt nhất: {{finger}}.",
+      "slowest": "Phím gõ chậm nhất: {{letter}}",
+      "slowestNote": "Thường mất {{time}} sau chữ đứng trước. ",
+      "slowestFinger": "Theo cách gõ 10 ngón, ngón chậm nhất: {{finger}}.",
+      "fewMistakes": "Rất ít lỗi",
+      "fewMistakesNote": "Chữ sai từ 3 lần trở lên sẽ được đánh dấu ở đây.",
+      "tip": "Xuất hiện {{total}} lần trong các từ của bạn\nSai khoảng {{rate}}, thường mất {{time}}",
+      "rare": "Chưa gõ đủ nhiều",
+      "withTexts": " Có tính cả các từ chép trong câu và bài đọc.",
+      "textsSince": " Có tính cả các từ chép trong câu và bài đọc, trừ phần gõ trước khi tính năng này có.",
+      "textsLater": " Hiện chỉ tính luyện từ. Câu và bài đọc được tính từ lần luyện sau.",
+      "noPhone": " Không tính từ gõ trên điện thoại.",
+      "noDictation": " Không tính từ chép chính tả kể từ 24/12/2026, vì lỗi ở đó có thể do nhớ sai chính tả chứ không do ngón tay."
+    },
+    "mixUps": {
+      "title": "Các phím hay nhầm",
+      "note": "Bên trái là phím đúng, bên phải là phím bạn gõ nhầm.",
+      "count": "{{total}} lần"
+    },
+    "mistakes": {
+      "title": "Các từ gõ sai",
+      "note": "Sai nhiều xếp trước, không gồm từ đã thuộc.",
+      "tip": "Số lỗi: {{total}}",
+      "practice": "Luyện {{total}} từ này"
+    },
+    "sentences": {
+      "title": "Số câu đã luyện: {{total}}",
+      "remembered": "{{total}} câu gõ đúng khi ôn vào ngày sau mà không nhìn tiếng Anh. ",
+      "note": "Mỗi chấm là một câu, xếp theo thứ tự bạn luyện lần đầu.",
+      "dotsLabel": "Mỗi chấm là một câu bạn đã luyện",
+      "review": "Ôn {{total}} câu",
+      "stageDetail": {
+        "0": "Chưa gõ đúng khi ôn vào ngày sau mà không nhìn tiếng Anh, hoặc vừa gõ sai",
+        "1": "Đã đúng khi ôn vào ngày sau mà không nhìn tiếng Anh, nhưng chưa thuộc",
+        "2": "Đúng khi không nhìn tiếng Anh, lần lượt sau ít nhất 1, 2, 4 và 7 ngày"
+      },
+      "stages": "Tính theo các lượt ôn: sau khi điền chỗ trống, một câu được tính khi bạn gõ từ gợi ý hoặc nghe chép vào ngày sau, không sai và không xem đáp án. Chỉ chép lại thì không tính.",
+      "modes": {
+        "title": "Tỉ lệ câu đúng ngay theo cách gõ",
+        "fromMemory": "Gõ từ gợi ý, đúng ngay {{share}}",
+        "note": "Đúng ngay nghĩa là không sai và không xem từ nào.",
+        "count": "{{share}} trong {{total}}"
+      },
+      "mistakes": "Các từ gõ sai trong câu"
+    },
+    "articles": {
+      "title": "Số bài đã gõ xong: {{total}}",
+      "started": "Số bài đã bắt đầu: {{total}}",
+      "note": "Mỗi dòng là một bài, mới nhất ở trên.",
+      "again": "Bạn đã chép lại {{total}} bài, trong đó {{faster}} bài nhanh hơn lần đầu.",
+      "openRow": " Bấm vào một dòng để gõ tiếp.",
+      "finished": "Đã xong {{total}} lần",
+      "inRound": "{{share}} của lượt này",
+      "gain": "+{{value}} so với lượt 1",
+      "showAll": "Xem cả {{total}}",
+      "deleted": "Bài đã xoá",
+      "rowsNote": "Tốc độ và độ chính xác lấy từ lượt gần nhất bạn chép đến hết, hoặc từ phần đã gõ.",
+      "mistakes": "Các từ gõ sai trong bài đọc"
+    },
+    "texts": {
+      "typed": "Đã gõ",
+      "times": "câu",
+      "lines": "câu",
+      "time": "Thời gian",
+      "copySpeed": "Tốc độ khi chép",
+      "copySpeedOnComputer": "Tốc độ khi chép, trên máy tính",
+      "copySpeedOnPhone": "Tốc độ khi chép, trên điện thoại",
+      "peeked": ", có xem đáp án",
+      "mistakesNote": "Sai nhiều xếp trước.",
+      "comma": ", "
+    },
+    "textSpeed": {
+      "title": "Câu và bài đọc: tốc độ theo tuần",
+      "note": "Chỉ tính phần chép. Năm ký tự tính là một từ, giống ở kết quả của câu và bài đọc. Tốc độ luyện từ được tính theo cách khác.",
+      "accuracy": "Câu và bài đọc: độ chính xác theo tuần",
+      "accuracyNote": "Chỉ tính phần chép. Tỉ lệ phím gõ đúng."
+    },
+    "share": {
+      "button": "Chia sẻ",
+      "title": "Chia sẻ thống kê",
+      "open": "Chia sẻ \"{{title}}\"",
+      "pick": "Chọn hình khác",
+      "picture": "Hình chia sẻ: {{text}}",
+      "names": {
+        "words": "Từ vựng",
+        "days": "Số ngày",
+        "hours": "Khung giờ",
+        "speed": "Tốc độ",
+        "dict": "Bộ từ",
+        "key": "Phím khó nhất",
+        "mix": "Hay nhầm",
+        "pauses": "Khựng lại",
+        "books": "Bài đọc",
+        "sentences": "Câu"
+      },
+      "fingers": "Bàn phím",
+      "words": {
+        "unit_one": "từ",
+        "unit_other": "từ",
+        "note": "Mỗi chấm là một từ",
+        "remembered": "{{total}} chấm toả sáng: đã đúng lại vào ngày sau"
+      },
+      "sentences": {
+        "unit_one": "câu",
+        "unit_other": "câu",
+        "note": "Mỗi chấm là một câu",
+        "remembered": "{{total}} chấm toả sáng: đã gõ lại từ trí nhớ"
+      },
+      "days": {
+        "unit_one": "ngày",
+        "unit_other": "ngày",
+        "note": "Luyện tập từ {{date}}",
+        "month": "{{name}}"
+      },
+      "hours": {
+        "title": ["Từ {{start}}:00 đến {{end}}:00", "là giờ gõ phím của tôi"],
+        "note": "{{share}} số chữ tôi gõ là trong khung giờ này",
+        "parts": {
+          "dawn": "",
+          "early": "",
+          "morning": "",
+          "noon": "",
+          "afternoon": "",
+          "evening": ""
+        }
+      },
+      "speed": {
+        "note": "Gõ từ nhanh hơn so với lúc bắt đầu"
+      },
+      "dict": {
+        "done_one": "Đã xong {{count}} chương",
+        "done_other": "Đã xong {{count}} chương",
+        "of": "trên {{total}}",
+        "finished": "Đã hoàn thành",
+        "all": "Đủ {{total}} chương"
+      },
+      "key": {
+        "title": "{{key}} là khắc tinh của tôi",
+        "note": "100 lần gõ sai khoảng {{total}} lần"
+      },
+      "mix": {
+        "title": ["Định gõ {{expected}},", "lại bấm {{typed}}"],
+        "note": "Đã {{total}} lần"
+      },
+      "pauses": {
+        "title": ["Những từ này luôn", "làm tôi khựng lại"]
+      },
+      "books": {
+        "unit": "bài tiếng Anh",
+        "note": "Gõ đến hết, từng chữ một",
+        "recent": "Trên kệ là {{total}} bài gần nhất"
+      }
+    }
+  },
+  "yearReview": {
+    "title": "Nhìn lại năm {{year}}",
+    "yours": "Năm {{year}} của bạn",
+    "until": "Dựa trên dữ liệu luyện tập trong trình duyệt này. Xem được đến ngày 15/1",
+    "open": "Xem ngay",
+    "basis": "Dựa trên dữ liệu luyện tập trong trình duyệt này",
+    "position": "Hình {{index}} trên {{total}}",
+    "previous": "Trước",
+    "next": "Tiếp",
+    "support": "Qwerty Learner miễn phí và là mã nguồn mở. ",
+    "supportLink": "Ủng hộ",
+    "fileName": "Nhìn lại năm {{name}}",
+    "pictures": {
+      "topic": "{{year}} · {{name}}",
+      "days": "Có luyện tập trong năm {{year}}",
+      "hours": "{{share}} số chữ tôi gõ năm {{year}} là trong khung giờ này",
+      "speed": "Gõ từ nhanh hơn trong năm {{year}}",
+      "mix": "{{total}} lần trong năm {{year}}"
+    },
+    "summary": {
+      "name": "Tổng kết",
+      "topic": "Một năm của tôi",
+      "note": "Mỗi ô là một ngày, luyện càng nhiều càng sáng",
+      "articles_one": "bài đọc",
+      "articles_other": "bài đọc",
+      "most": "Luyện nhiều nhất"
+    }
+  },
+  "word": {
+    "word": "Từ",
+    "translation": "Nghĩa",
+    "mistakes": "Số lỗi",
+    "dictionary": "Bộ từ"
+  },
+  "errorBook": {
+    "back": "Về sổ từ sai",
+    "preparing": "Đang chuẩn bị...",
+    "practiceFailed": "Không tải được một bộ từ. Hãy kiểm tra kết nối mạng rồi thử lại",
+    "nothingToPractice": "Các từ này không còn trong bộ từ nên không luyện được",
+    "exportFailed": "Xuất thất bại. Vui lòng thử lại",
+    "exporting": "Đang xuất...",
+    "export": "Xuất",
+    "loadFailed": "Không tải được dữ liệu",
+    "averageTime": "TG trung bình",
+    "practiceCount": "Số lần luyện",
+    "sort": {
+      "label": "Sắp xếp",
+      "desc": "Sai nhiều nhất",
+      "asc": "Sai ít nhất",
+      "none": "Thời gian luyện"
+    },
+    "empty": "Chưa có từ sai",
+    "emptyDetail": "Những từ bạn gõ sai khi luyện sẽ được lưu ở đây.",
+    "remembered": "Đã đúng lại vào các ngày sau nên xếp cuối",
+    "deleted": "Đã xoá các lỗi của “{{word}}”",
+    "openDetail": "Xem chi tiết {{word}}",
+    "detail": "Chi tiết {{word}}",
+    "mistakeCount_one": "{{count}} lỗi",
+    "mistakeCount_other": "{{count}} lỗi",
+    "deleteWord": "Xoá các lỗi của {{word}}",
+    "delete": "Xoá lỗi",
+    "pagination": "Từ sai trước và sau",
+    "previousWord": "Từ sai trước",
+    "nextWord": "Từ sai sau"
+  },
+  "friendLinks": {
+    "items": {
+      "ez": {
+        "title": "ez Vocabulary",
+        "description": "Ứng dụng học từ tiếng Anh tối giản, có chế độ gợi nhớ khá thử thách. Không cần đăng ký, tải về là dùng"
+      },
+      "kai": {
+        "description": "Blog cá nhân của Kai: bài viết kỹ thuật, suy nghĩ về cuộc sống và vài dự án nhỏ thú vị"
+      },
+      "webWorker": {
+        "title": "Web Worker, podcast cho lập trình viên front-end",
+        "description": "Podcast tiếng Trung, nơi vài lập trình viên front-end trò chuyện về tin tức, nghề nghiệp, chọn công nghệ và mọi thứ về phát triển web."
+      }
+    },
+    "title": "Liên kết bạn bè",
+    "contact": "Muốn thêm liên kết của bạn? Gửi email tới "
+  },
+  "gallery": {
+    "tabTitle": "Bộ từ: Oxford, IELTS, TOEIC, TOEFL, GRE",
+    "continue": "Học tiếp {{name}}",
+    "practiced": "{{times}} lần",
+    "inProgress": "Từ thứ {{word}}",
+    "mistypedLetters": "Chữ gõ sai",
+    "loadFailed": "Chưa tải được. Vui lòng tải lại trang.",
+    "noMistakes": "Bộ từ này chưa có lỗi nào.",
+    "chapters": "Chương",
+    "mistakes": "Từ sai",
+    "review": "Ôn tập",
+    "request": {
+      "title": "Muốn thêm bộ từ khác?",
+      "button": "Tìm thêm bộ từ",
+      "description": "Nếu biết chút lập trình, bạn có thể làm theo hướng dẫn thêm bộ từ của dự án gốc (tiếng Trung). Mọi đóng góp đều được hoan nghênh!",
+      "guide": "Mở hướng dẫn thêm bộ từ"
+    },
+    "reviewCreatedAt": "Tạo lúc {{time}}",
+    "reviewMistakeCount": "Số từ sai trong bộ này: {{total}}",
+    "startReview": "Bắt đầu ôn",
+    "startNewReview": "Tạo lượt ôn mới",
+    "reviewDescription": "Mỗi lượt ôn tối đa {{total}} từ. Từ sai nhiều và sai gần đây xếp trước, từ đã gõ đúng lại xếp cuối.",
+    "continueReview": "Ôn tiếp",
+    "disclaimer": "Các bộ từ trong dự án đến từ những dự án mã nguồn mở và người đóng góp trong cộng đồng, hoàn toàn miễn phí. Chúng tôi biết ơn và tôn trọng quyền sở hữu trí tuệ của mọi người đóng góp. Dữ liệu chỉ dùng cho học tập và nghiên cứu cá nhân, nghiêm cấm mọi mục đích thương mại. Nếu bạn giữ bản quyền của nội dung nào và cho rằng việc sử dụng ở đây xâm phạm quyền của bạn, hãy liên hệ qua email ở cuối trang. Khi nhận được khiếu nại hợp lệ, chúng tôi sẽ gỡ nội dung hoặc xin phép sớm nhất có thể. Người dùng dữ liệu cũng cần tôn trọng quyền của chủ sở hữu và tuân thủ pháp luật hiện hành. Chúng tôi cố gắng giữ dữ liệu hợp pháp và chính xác, nhưng không đảm bảo về tính chính xác, đầy đủ, hợp pháp hay độ tin cậy. Bạn tự chịu rủi ro khi sử dụng.",
+    "title": "Bộ từ",
+    "content": "Nội dung",
+    "current": "Đang luyện",
+    "progress": "Đã luyện {{done}} trên {{total}} chương",
+    "search": {
+      "label": "Tìm bộ từ",
+      "placeholder": "Tìm bộ từ, ví dụ IELTS hoặc Oxford",
+      "shortPlaceholder": "Tìm, ví dụ IELTS, Oxford",
+      "clear": "Esc để xoá",
+      "count_one": "{{count}} bộ từ",
+      "count_other": "{{count}} bộ từ",
+      "keys": "Phím mũi tên để chọn, Enter để mở",
+      "noResults": "Không có bộ từ nào cho “{{query}}”",
+      "tryKnownName": "Thử tìm một phần tên:",
+      "tryExample": "Thử tên kỳ thi, giáo trình hoặc nhà xuất bản:",
+      "examples": "IELTS|TOEFL|Oxford|Python"
+    },
+    "start": "Bắt đầu luyện",
+    "startAgain": "Luyện lại",
+    "finished": "Đã xong",
+    "words": "{{words}} từ, {{chapters}} chương",
+    "practicedWords": "Bạn đã luyện {{done}} từ, còn {{rest}} từ",
+    "allPracticed": "Bạn đã luyện hết các từ này",
+    "firstWords": "Những từ đầu: ",
+    "next": {
+      "volume": "Tiếp theo: {{name}}",
+      "day": "Tiếp theo: {{name}}",
+      "level": "Tiếp theo: {{name}}"
+    },
+    "recent": {
+      "label": "Luyện gần đây",
+      "continue": "Tiếp tục",
+      "continueName": "Tiếp tục {{name}}"
+    },
+    "tabs": "Nội dung học",
+    "shelves": "Phân loại",
+    "disclaimerTitle": "Nguồn và bản quyền của các bộ từ",
+    "wordSeparator": ", ",
+    "nameWithNote": "{{name}} ({{note}})",
+    "myTab": "Bộ từ của tôi",
+    "import": "Nhập bộ từ",
+    "myEmptyTitle": "Biến danh sách từ của bạn thành bộ từ",
+    "myEmptyDetail": "Ghi chú trên lớp, bảng tính thầy cô gửi hay từ bạn tự gom: nhập vào rồi luyện như mọi bộ từ khác. Chúng nằm trong trình duyệt của bạn và có trong bản sao lưu.",
+    "edit": "Sửa",
+    "deletedDicts": "Bộ từ đã xoá ({{total}})",
+    "restore": "Khôi phục",
+    "restoreName": "Khôi phục {{name}}",
+    "noWordsLeft": "Không còn từ nào"
+  },
+  "language": {
+    "en": "Tiếng Anh",
+    "ja": "Tiếng Nhật",
+    "de": "Tiếng Đức",
+    "kk": "Tiếng Kazakh",
+    "id": "Tiếng Indonesia",
+    "code": "Lập trình"
+  },
+  "header": {
+    "switchDictionary": "Đổi bộ từ",
+    "switchChapter": "Đổi chương",
+    "reviewMode": "Ôn từ sai",
+    "openErrorBook": "Mở sổ từ sai",
+    "statistics": "Xem thống kê",
+    "fingerPositionTitle": "Vị trí đặt ngón tay nên dùng",
+    "loopTimes": "Số lần gõ mỗi từ",
+    "loopInfinite": "Không giới hạn",
+    "keySound": "Tiếng gõ phím",
+    "effectSound": "Âm báo đúng/sai",
+    "loop": "Lặp lại mỗi từ",
+    "errorBook": "Sổ từ sai",
+    "darkMode": "Chế độ tối",
+    "fingerPosition": "Vị trí ngón tay",
+    "more": "Thêm",
+    "dictation": "Chép chính tả",
+    "translation": "Nghĩa",
+    "loopOff": "Một lần",
+    "loopCount": "{{times}} lần",
+    "wordList": "Danh sách từ",
+    "closeWordList": "Đóng danh sách từ",
+    "finger": {
+      "picture": "Ngón nào bấm phím nào"
+    }
+  },
+  "pronunciation": {
+    "closed": "Đã tắt tiếng",
+    "togglePhonetic": "Hiện phiên âm",
+    "toggleWord": "Đọc từ",
+    "afterMistake": "Đọc lại khi gõ sai",
+    "afterMistakeInDictation": "Không áp dụng khi chép chính tả mà đang tắt đọc từ",
+    "toggleTranslation": "Hiện nút đọc nghĩa",
+    "toggleLoop": "Lặp lại phát âm",
+    "accent": "Giọng",
+    "tip": "Nhấn {{key}} để nghe lại",
+    "title": "Phát âm và phiên âm"
+  },
+  "accent": {
+    "us": "Mỹ",
+    "uk": "Anh",
+    "de": "Đức",
+    "romaji": "Romaji",
+    "hapin": "Hapin",
+    "zh": "Phổ thông",
+    "ja": "Nhật",
+    "kk": "Kazakh",
+    "id": "Indonesia"
+  },
+  "result": {
+    "onlyWrong": "Tốt lắm! Số từ sai: {{total}}",
+    "allCorrect": "Tuyệt vời! Đúng hết!",
+    "readWord": "Đọc {{word}}",
+    "accuracy": "Độ chính xác",
+    "time": "Thời gian",
+    "dictation": "Chép chính tả",
+    "repeat": "Luyện lại chương",
+    "next": "Chương tiếp",
+    "others": "Luyện chương khác",
+    "reviewMore": "Ôn thêm {{total}} từ",
+    "label": "Kết quả",
+    "otherDictionary": "Chọn bộ từ khác",
+    "space": "Space",
+    "closeHint": "Đóng và luyện lại chương này",
+    "exitReview": "Thoát ôn tập",
+    "someMistakes": "Chỉ sai chút xíu. Lần sau sẽ tốt hơn!",
+    "manyMistakes": "Chương này hơi khó. Luyện thêm lượt nữa nhé!",
+    "allSkipped": "Đã bỏ qua mọi từ nên không có điểm",
+    "noMistakes": "Đã gõ {{total}} từ, không sai lỗi nào",
+    "allSkippedAfterResume": "Bạn chưa gõ từ nào sau khi tiếp tục",
+    "noMistakesAfterResume": "Đã gõ {{total}} từ sau khi tiếp tục, không sai lỗi nào",
+    "countedAfterResume": "Chỉ tính các từ từ lúc bạn tiếp tục",
+    "backupReminder": "{{total}} lượt luyện của bạn chỉ nằm trong trình duyệt này. Tự động tải bản sao lưu mỗi tuần nhé?",
+    "backupReminderSafari": "Safari có thể xoá {{total}} lượt luyện của bạn nếu lâu không mở. Tự động tải bản sao lưu mỗi tuần nhé?",
+    "backupLater": "Để sau",
+    "backupDone": "Đã lưu. Bạn tìm trong mục tải xuống của trình duyệt, và có thể dùng tệp này để học tiếp trên máy khác.",
+    "backupReminderFolder": "{{total}} lượt luyện của bạn chỉ nằm trong trình duyệt này. Có thể tự động lưu một bản vào máy tính.",
+    "setUpAutoSave": "Thiết lập tự lưu",
+    "turnOnAutoDownload": "Bật",
+    "autoDownloadOn": "Đã bật, mỗi tuần nhiều nhất một lần. Hãy kiểm tra bản đầu tiên trong mục tải xuống.",
+    "folderPaused": "Tự lưu cần bạn xác nhận. Khi trình duyệt hỏi, chọn \"Cho phép mỗi lần truy cập\" để không bị hỏi lại.",
+    "folderFailed": "Gần đây không lưu được dữ liệu vào thư mục \"{{folder}}\".",
+    "folderLook": "Chi tiết"
+  },
+  "settings": {
+    "advanced": {
+      "example": "Câu ví dụ",
+      "exampleDescription": "Hiện dưới phần nghĩa, với những từ có câu ví dụ",
+      "random": "Xáo trộn từ",
+      "randomDescription": "Áp dụng từ chương sau",
+      "neighbors": "Từ trước và từ sau",
+      "ignoreCase": "Không phân biệt hoa thường",
+      "ignoreCaseDescription": "“hello” và “Hello” đều đúng",
+      "selectText": "Cho phép bôi đen chữ",
+      "showHint": "Xem đáp án khi chép chính tả",
+      "showHintDescription": "Rê chuột lên từ",
+      "romajiDescription": "Hiện si, ti, tu thay cho shi, chi, tsu. Gõ kiểu nào cũng được",
+      "useKunrei": "Dùng romaji kiểu Kunrei",
+      "keepInput": "Giữ lại chữ gõ sai",
+      "keepInputDescription": "Sửa bằng Backspace, đúng hết các chữ mới sang từ sau",
+      "pause": "Dừng sau mỗi từ",
+      "pauseDescription": "Dừng một chút trước từ tiếp theo. Nhấn Space để qua ngay",
+      "pauseDuration": "Thời gian dừng",
+      "pauseRead": "Đọc lại từ trong lúc dừng",
+      "seconds": "{{seconds}} giây",
+      "pauseReadDisabled": "Đang tắt phát âm từ. Hãy bật để dùng mục này",
+      "input": "Gõ phím",
+      "display": "Hiển thị",
+      "chapter": "Chương",
+      "showHintDescriptionWithHotkey": "Rê chuột lên từ, hoặc giữ {{key}}"
+    },
+    "data": {
+      "backup": "Sao lưu",
+      "recordCount": "{{total}} lượt luyện",
+      "neverBackedUp": "Chưa sao lưu",
+      "backedUpToday": "Sao lưu gần nhất: hôm nay",
+      "backedUpAgo": "Sao lưu gần nhất: {{days}} ngày trước",
+      "onlyHere": "Chỉ lưu trong trình duyệt này",
+      "exportLabel": "Sao lưu ra tệp",
+      "exportDescription": "Dữ liệu luyện tập, từ đã lưu, từ đã biết, vị trí trong từng bộ từ và cài đặt, tất cả trong một tệp.",
+      "exportButton": "Lưu một bản",
+      "exported": "Đã lưu. Bạn tìm trong mục tải xuống của trình duyệt.",
+      "exportFailed": "Sao lưu thất bại. Vui lòng thử lại.",
+      "exportProgress": "Tiến độ sao lưu",
+      "importLabel": "Khôi phục từ bản sao lưu",
+      "importDescription": "Gộp bản sao lưu với dữ liệu hiện có. Không bên nào bị mất.",
+      "importButton": "Chọn tệp",
+      "importProgress": "Tiến độ gộp",
+      "confirm": "Gộp dữ liệu hai bên?",
+      "confirmFile": "{{file}}, lưu ngày {{date}}",
+      "current": "Hiện tại",
+      "inBackup": "Trong bản sao lưu",
+      "shared": "Có ở cả hai",
+      "merged": "Sau khi gộp",
+      "records": "{{total}}",
+      "newSavedWords": "Thêm {{total}} từ đã lưu.",
+      "newKnownWords": "Thêm {{total}} từ đã biết.",
+      "newSentences": "Thêm {{total}} lượt luyện câu và bài đọc.",
+      "newArticles": "Thêm {{total}} bài đã dán.",
+      "newOwnDicts": "Thêm {{total}} bộ từ của bạn.",
+      "changedOwnWords": "{{total}} chỗ thêm hoặc sửa trong bộ từ của bạn.",
+      "deletedComeBack": "Lỗi hoặc từ bạn đã xoá sẽ quay lại nếu bản sao lưu vẫn còn.",
+      "takeState": "Dùng luôn cài đặt và bộ từ hiện tại của bản sao lưu",
+      "confirmImport": "Gộp",
+      "cancel": "Huỷ",
+      "imported": "Đã gộp. {{total}} lượt mới.",
+      "importedOther": "Đã gộp.",
+      "importedSentences": "{{total}} lượt luyện câu và bài đọc mới.",
+      "importedArticles": "{{total}} bài dán mới.",
+      "nothingNew": "Mọi thứ trong bản sao lưu đã có sẵn ở đây. Không có gì thay đổi.",
+      "undone": "Mọi thứ đã trở lại như trước khi gộp.",
+      "undoFailed": "Chưa hoàn tác hết. Vui lòng thử lại.",
+      "invalidFile": "Không đọc được “{{file}}”. Hãy chọn tệp sao lưu đã lưu từ đây (.gz). Dữ liệu hiện tại không thay đổi.",
+      "importFailed": "Việc gộp chưa hoàn tất. Dữ liệu của bạn vẫn còn đủ. Vui lòng thử lại.",
+      "withoutDicts": "Không đọc được các bộ từ của bạn. Bản sao lưu này có dữ liệu luyện tập nhưng không có các bộ từ đó.",
+      "newClueRounds": "Số lượt “5 từ mỗi ngày” sẽ thêm: {{total}}.",
+      "newCards": "Thêm {{total}} câu trả lời từ thẻ."
+    },
+    "sound": {
+      "word": "Phát âm từ",
+      "volume": "Âm lượng",
+      "rate": "Tốc độ",
+      "translation": "Đọc nghĩa",
+      "keySoundType": "Kiểu tiếng phím",
+      "keySound": "Tiếng gõ phím",
+      "effectSound": "Âm báo đúng/sai",
+      "playKeySound": "Phát tiếng khi nhấn phím",
+      "playEffectSound": "Phát tiếng khi gõ đúng hoặc sai",
+      "timbre": "Âm sắc",
+      "preview": "Nghe thử"
+    },
+    "view": {
+      "font": "Cỡ chữ",
+      "reset": "Đặt lại cỡ chữ",
+      "foreign": "Từ",
+      "translation": "Nghĩa",
+      "language": "Ngôn ngữ giao diện",
+      "theme": "Giao diện"
+    },
+    "open": "Mở cài đặt",
+    "tabs": {
+      "sound": "Âm thanh",
+      "advanced": "Luyện tập",
+      "view": "Giao diện",
+      "data": "Dữ liệu",
+      "hotkeys": "Phím tắt"
+    },
+    "title": "Cài đặt"
+  },
+  "share": {
+    "slogans": [
+      {
+        "word": "FAST",
+        "sentence": "Nhanh như có thêm một bàn tay"
+      },
+      {
+        "word": "RAIN",
+        "sentence": "Tiếng phím rơi như mưa rào"
+      },
+      {
+        "word": "BOLT",
+        "sentence": "Tia chớp lướt qua bàn phím"
+      },
+      {
+        "word": "GUST",
+        "sentence": "Đôi tay nhanh như cơn gió"
+      },
+      {
+        "word": "TRUE",
+        "sentence": "Phím nào cũng trúng đích"
+      },
+      {
+        "word": "RUSH",
+        "sentence": "Gõ hết tốc lực"
+      },
+      {
+        "word": "WIND",
+        "sentence": "Gõ nhanh như gió"
+      },
+      {
+        "word": "NEAT",
+        "sentence": "Vừa nhanh vừa chuẩn, gọn gàng."
+      },
+      {
+        "word": "FLOW",
+        "sentence": "Trôi chảy nhẹ nhàng như đi dạo"
+      },
+      {
+        "word": "DEFT",
+        "sentence": "Khéo léo đến bất ngờ"
+      },
+      {
+        "word": "MAGE",
+        "sentence": "Nhanh như có phép thuật."
+      },
+      {
+        "word": "BEND",
+        "sentence": "Ngón tay thật linh hoạt."
+      },
+      {
+        "word": "SOAR",
+        "sentence": "Lướt trên bàn phím như cánh chim."
+      },
+      {
+        "word": "WITS",
+        "sentence": "Con chữ tuôn ra không ngớt."
+      },
+      {
+        "word": "IRON",
+        "sentence": "Nhanh, chuẩn, miễn nhiễm lỗi gõ."
+      },
+      {
+        "word": "BOTH",
+        "sentence": "Tốc độ và chính xác, không gì cản nổi."
+      },
+      {
+        "word": "LIVE",
+        "sentence": "Con chữ như sống dậy."
+      }
+    ],
+    "save": "Lưu",
+    "button": "Chia sẻ kết quả với bạn bè",
+    "title": "Chia sẻ kết quả",
+    "copy": "Sao chép hình",
+    "copied": "Đã sao chép",
+    "copyFailed": "Không sao chép được. Hãy lưu hình.",
+    "otherPicture": "Hình minh hoạ khác",
+    "dark": "Tối",
+    "style": "Kiểu",
+    "styles": {
+      "number": "Con số",
+      "idiom": "Phím chữ",
+      "days": "Số ngày",
+      "words": "Từ vựng",
+      "quote": "Trích dẫn"
+    },
+    "picture": "Hình chia sẻ: {{name}}, {{wpm}} WPM, độ chính xác {{accuracy}}%, thời gian {{time}}",
+    "failed": "Không vẽ được hình. Hãy đóng lại rồi thử lần nữa.",
+    "otherFailed": "Hình minh hoạ này chưa tải được. Hãy thử hình khác.",
+    "card": {
+      "streak": "{{total}} ngày liên tiếp",
+      "day": "Ngày {{total}}",
+      "article": "Bài đọc",
+      "sentences": "{{total}} câu"
+    }
+  },
+  "speed": {
+    "time": "Thời gian",
+    "input": "Đã gõ",
+    "correct": "Đúng"
+  },
+  "start": {
+    "start": "Bắt đầu",
+    "pause": "Dừng",
+    "restart": "Làm lại",
+    "restarted": "Đã bắt đầu lại chương",
+    "resumed": "Tiếp tục từ thứ {{number}}",
+    "fromBeginning": "Từ đầu",
+    "nextChapter": "Đã xong {{from}}. Sang {{to}}",
+    "backTo": "Quay lại {{name}}",
+    "lastChapterDone": "Đã xong chương cuối. Bạn có thể gõ lại hoặc chọn bộ từ khác",
+    "reviewDone": "Đã xong {{review}}. Sang {{name}}"
+  },
+  "dictation": {
+    "hideAll": "Ẩn hết",
+    "hideVowel": "Ẩn nguyên âm",
+    "hideConsonant": "Ẩn phụ âm",
+    "randomHide": "Ẩn ngẫu nhiên",
+    "toggle": "Chế độ chép chính tả",
+    "mode": "Kiểu ẩn",
+    "autoPlay": "Đọc từ khi chép chính tả",
+    "autoPlayTip": "Khi tắt, nhấn {{key}} để nghe từ",
+    "autoPlayTipWithoutHotkey": "Khi tắt, bấm vào loa để nghe từ"
+  },
+  "listening": {
+    "name": "Nghe viết",
+    "toggle": "Nghe rồi gõ lại từ",
+    "start": "Nhấn phím bất kỳ để nghe",
+    "tip": "Space để nghe lại. Giữ {{key}} để xem đáp án",
+    "tipWithoutHotkey": "Space để nghe lại. Rê chuột lên từ để xem đáp án",
+    "tipOnPhone": "Chạm vào loa để nghe, giữ dòng chữ để xem",
+    "startOnPhone": "Chạm một chữ bất kỳ để nghe",
+    "noSound": "Từ này không đọc được. Hãy gõ dựa vào nghĩa",
+    "answer": "Chép lại một lần rồi nghe từ tiếp theo",
+    "allRight": "Nghe đúng cả {{total}} từ"
+  },
+  "about": {
+    "welcome": {
+      "lead": "Miễn phí, mã nguồn mở, có nghĩa tiếng Việt. Mở ra là gõ được ngay.",
+      "introduction": "Giới thiệu Qwerty Learner",
+      "hasRecords": "Đã luyện trên máy tính?",
+      "import": "Nhập bản sao lưu"
+    },
+    "start": "Bắt đầu luyện",
+    "slogan": "Học từ vựng và luyện gõ tiếng Anh cho người làm việc với bàn phím",
+    "freeFor": "Mã nguồn mở, phi lợi nhuận, đã miễn phí {{days, number}} ngày."
+  },
+  "keyboard": {
+    "title": "Cần bàn phím để luyện",
+    "detail": "Kết nối bàn phím rồi nhấn phím bất kỳ, hoặc mở trang này trên máy tính.",
+    "detailWithScreen": "Kết nối bàn phím rồi nhấn phím bất kỳ, hoặc gõ trên màn hình.",
+    "onScreen": "Gõ trên màn hình",
+    "browse": "Xem các từ",
+    "copyLink": "Sao chép liên kết",
+    "copyShort": "Chép liên kết",
+    "copied": "Đã sao chép",
+    "copyFailed": "Nhấn giữ địa chỉ để chép"
+  },
+  "saveFailure": {
+    "words": "Số lượt luyện chưa lưu được: {{total}}",
+    "place": "Cài đặt và vị trí chưa được lưu, sẽ mất khi đóng trang",
+    "detail": "Kiểm tra xem trình duyệt có cho trang này lưu dữ liệu và ổ đĩa còn trống không."
+  },
+  "practice": {
+    "readTranslation": "Đọc nghĩa",
+    "showWord": "Giữ {{key}} để xem cả từ",
+    "start": "Nhấn phím bất kỳ để bắt đầu",
+    "continue": "Nhấn phím bất kỳ để tiếp tục",
+    "skip": "Bỏ qua từ này",
+    "showWordOnHover": "Rê chuột lên từ để xem",
+    "correctMistake": "Có chữ gõ sai. Nhấn Backspace để sửa",
+    "wrongRepeatedly": "Vẫn chưa đúng? Hãy xem lại chính tả, tắt bộ gõ tiếng Việt (Unikey, EVKey), hoặc tắt tiện ích chiếm bàn phím.",
+    "loadFailed": "Không tải được bộ từ",
+    "loadFailedDetail": "Kiểm tra kết nối mạng rồi thử lại.",
+    "imeTip": "Hãy tắt bộ gõ (Unikey, EVKey, Telex). Ký tự vừa rồi đã được bỏ qua và không tính là lỗi."
+  },
+  "hotkeys": {
+    "title": "Phím tắt ở trang luyện tập",
+    "description": "Bấm vào một phím tắt rồi nhấn tổ hợp mới. Nhấn Esc để huỷ. Không đổi được Enter và các phím tắt ở trang kết quả.",
+    "recording": "Nhấn tổ hợp mới",
+    "none": "Chưa đặt",
+    "clear": "Xoá",
+    "clearAction": "Xoá phím tắt: {{action}}",
+    "changeAction": "Đổi phím tắt: {{action}}, hiện là {{key}}",
+    "reset": "Khôi phục phím tắt mặc định",
+    "tooltip": "{{text}} ({{key}})",
+    "actions": {
+      "peek": "Giữ để xem từ và nghĩa",
+      "pronounce": "Nghe phát âm",
+      "toggleDictation": "Chế độ chép chính tả",
+      "toggleTranslation": "Hiện nghĩa",
+      "prevWord": "Từ trước",
+      "nextWord": "Từ sau",
+      "toggleWordBook": "Lưu hoặc bỏ lưu từ",
+      "toggleKnown": "Đánh dấu đã biết hoặc chưa"
+    },
+    "error": {
+      "fixed": "Phím này đã có chức năng cố định. Hãy chọn phím khác",
+      "needsModifier": "Chữ, số và ký hiệu phải đi kèm {{ctrl}}, {{alt}} hoặc {{meta}}",
+      "browser": "Trình duyệt đang dùng phím tắt này. Hãy chọn phím khác",
+      "used": "{{key}} đã dùng cho “{{action}}”"
+    }
+  },
+  "wordBook": {
+    "openWord": "Xem {{word}}",
+    "title": "Từ đã lưu",
+    "open": "Xem từ đã lưu",
+    "add": "Lưu từ",
+    "remove": "Bỏ khỏi từ đã lưu",
+    "back": "Về từ đã lưu",
+    "backTo": "Quay lại {{name}}",
+    "goOn": "Tiếp tục",
+    "practice": "Luyện tập",
+    "count_one": "{{count}} từ",
+    "count_other": "{{count}} từ",
+    "playWord": "Nghe phát âm {{word}}",
+    "removeWord": "Bỏ {{word}}",
+    "removed": "Đã bỏ “{{word}}”",
+    "undo": "Hoàn tác",
+    "empty": "Chưa lưu từ nào",
+    "emptyDetail": "Khi luyện, bấm dấu trang cạnh từ để lưu vào đây.",
+    "emptyDetailOnPhone": "Khi luyện, chạm “Lưu” phía trên bàn phím để lưu từ vào đây.",
+    "emptyDetailWithHotkey": "Khi luyện, bấm dấu trang cạnh từ hoặc nhấn {{key}} để lưu vào đây.",
+    "unavailable": "Không tải được các từ đã lưu",
+    "unavailableDetail": "Kiểm tra xem trình duyệt có cho trang này lưu dữ liệu không, rồi tải lại trang.",
+    "saveFailed": "Chưa lưu được thay đổi. Kiểm tra xem trình duyệt có cho trang này lưu dữ liệu không",
+    "language": "Ngôn ngữ",
+    "languages": {
+      "en": "Tiếng Anh",
+      "code": "Lập trình",
+      "romaji": "Tiếng Nhật (romaji)",
+      "ja": "Tiếng Nhật",
+      "zh": "Tiếng Trung",
+      "de": "Tiếng Đức",
+      "kk": "Tiếng Kazakh",
+      "hapin": "Tiếng Kazakh (Hapin)",
+      "id": "Tiếng Indonesia"
+    },
+    "pagination": "Trang",
+    "previousPage": "Trang trước",
+    "nextPage": "Trang sau",
+    "column": {
+      "notation": "Cách đọc",
+      "usPhonetic": "Phiên âm Mỹ",
+      "ukPhonetic": "Phiên âm Anh",
+      "addedAt": "Ngày lưu"
+    },
+    "format": {
+      "xlsx": "Excel (.xlsx)",
+      "csv": "CSV (.csv)"
+    }
+  },
+  "example": {
+    "hide": "Ẩn ví dụ",
+    "hidden": "Đã ẩn ví dụ. Bật lại trong Cài đặt - Luyện tập",
+    "ai": "AI viết",
+    "aiDetail": "Do AI viết nên có thể có lỗi",
+    "notes": "Cách dùng",
+    "notesAi": "Cụm từ do AI tạo nên có thể có lỗi",
+    "notesEmpty": "Từ này chưa có cụm từ hoặc mẹo",
+    "tipSpell": "Chính tả",
+    "tipDiff": "Dễ nhầm",
+    "tipSplit": "Cấu tạo",
+    "tipUse": "Cách dùng",
+    "tatoeba": "Từ Tatoeba, tác giả {{author}} (CC BY 2.0 FR)",
+    "tatoebaEdited": "Từ Tatoeba, tác giả {{author}} (CC BY 2.0 FR, có chỉnh sửa)",
+    "read": "Đọc câu ví dụ",
+    "readFailed": "Hiện không đọc được câu ví dụ. Kiểm tra mạng, hoặc thêm giọng đọc tiếng Anh trong cài đặt hệ thống."
+  },
+  "knownWords": {
+    "title": "Từ đã biết",
+    "add": "Đánh dấu đã biết",
+    "addHint": "Đánh dấu đã biết và bỏ qua từ nay",
+    "remove": "Bỏ đánh dấu đã biết",
+    "addedShort": "Đã đánh dấu “{{word}}” là đã biết",
+    "added": "Đã đánh dấu “{{word}}” là đã biết. Các chương sau sẽ bỏ qua từ này",
+    "removed": "“{{word}}” không còn là từ đã biết",
+    "skipped": "{{total}} từ, bỏ qua {{skipped}} từ đã biết",
+    "allKnown": "Bạn đã biết cả {{total}} từ trong chương này",
+    "allKnownDetail": "Sang chương tiếp theo, hoặc luyện lại chương này.",
+    "practiceAnyway": "Vẫn luyện",
+    "count_one": "{{count}} từ, được bỏ qua trong mọi bộ từ",
+    "count_other": "{{count}} từ, được bỏ qua trong mọi bộ từ",
+    "empty": "Chưa có từ đã biết",
+    "emptyDetail": "Khi luyện, bấm dấu tích cạnh từ. Từ đó sẽ được bỏ qua trong mọi bộ từ.",
+    "emptyDetailOnPhone": "Khi luyện, chạm “Đã biết” phía trên bàn phím. Từ đó sẽ được bỏ qua trong mọi bộ từ.",
+    "emptyDetailWithHotkey": "Khi luyện, bấm dấu tích cạnh từ hoặc nhấn {{key}}. Từ đó sẽ được bỏ qua trong mọi bộ từ.",
+    "unavailable": "Không tải được các từ đã biết"
+  },
+  "dailyReview": {
+    "start": "Ôn {{total}} từ",
+    "back": "Quay lại",
+    "tooltip": "Từ đã luyện, đến hạn ôn hôm nay: {{total}}",
+    "note": "Nhìn nghĩa rồi gõ từ. Giữ {{key}} để xem đáp án, từ đó sẽ quay lại vào ngày mai",
+    "noteWithoutHotkey": "Nhìn nghĩa rồi gõ từ. Rê chuột lên từ để xem đáp án, từ đó sẽ quay lại vào ngày mai",
+    "noteOnPhone": "Nhìn nghĩa rồi gõ từ. Giữ dòng chữ để xem, từ đó sẽ quay lại vào ngày mai",
+    "introTitle": "Ôn lại những gì đã học",
+    "introDetail": "Từ đã luyện sẽ quay lại sau {{days}} ngày, và tính lại từ đầu nếu gõ sai hoặc xem đáp án. Mỗi lượt ôn tối đa 20 từ, nhìn nghĩa để gõ. Những lần luyện trước cũng được tính.",
+    "introKnown": "Với từ đã nắm chắc, bấm dấu tích bên cạnh để nó không quay lại nữa.",
+    "introClose": "Đã hiểu",
+    "separator": ", ",
+    "comma": ", ",
+    "failed": "{{total}} từ quay lại ngày mai",
+    "later": "{{total}} từ quay lại sau {{days}} ngày",
+    "laterRange": "{{total}} từ quay lại sau {{min}}–{{max}} ngày",
+    "learned": "{{total}} từ đã thuộc",
+    "left": "{{total}} từ chưa ôn",
+    "today": "Hôm nay: {{total}} từ · Liên tiếp: {{days}} ngày",
+    "continue": "Học tiếp {{name}}",
+    "introCards": "Từ đã luyện sẽ quay lại khi bạn sắp quên. Bạn nhìn từ và nhớ nghĩa, khi quen hơn thì gõ từ theo nghĩa. Từ đã quên sẽ quay lại vào hôm sau. Những lần luyện trước cũng được tính."
+  },
+  "phonetic": {
+    "us": "Mỹ",
+    "uk": "Anh"
+  },
+  "sidebar": {
+    "pages": "Dữ liệu của tôi",
+    "errorBook": "Từ sai",
+    "wordBook": "Đã lưu",
+    "statistics": "Thống kê",
+    "wordList": "DS từ",
+    "yearReview": "Năm nay",
+    "dailyWords": "5 từ/ngày",
+    "memorize": "Thẻ từ"
+  },
+  "sentence": {
+    "switch": {
+      "label": "Nội dung luyện",
+      "words": "Từ",
+      "sentences": "Câu",
+      "articles": "Bài đọc"
+    },
+    "group": "Nhóm {{number}}",
+    "switchGroup": "Đổi nhóm",
+    "typed": "Đã gõ",
+    "empty": "Bộ từ này chưa có câu ví dụ",
+    "emptyDetail": "Hãy chọn bộ từ khác, hoặc gõ các câu của Oxford 3000. Hầu hết bộ từ tiếng Anh đều có câu.",
+    "chooseDictionary": "Chọn bộ từ",
+    "openDefault": "Gõ các câu của Oxford 3000",
+    "loadFailed": "Không tải được các câu",
+    "parts": {
+      "review": "Ôn tập",
+      "copy": "Chép lại",
+      "again": "Điền chỗ trống",
+      "retry": "Lần nữa",
+      "single": {
+        "copy": "Chép lại",
+        "cloze": "Điền chỗ trống",
+        "translation": "Chỉ xem gợi ý",
+        "dictation": "Nghe chép"
+      }
+    },
+    "hint": {
+      "button": "Gợi ý: {{name}}",
+      "label": "Mức gợi ý",
+      "auto": "Tự động",
+      "autoDetail": "Chép trước, rồi điền chỗ trống",
+      "copy": "Chép lại",
+      "copyDetail": "Luôn nhìn thấy câu",
+      "cloze": "Điền chỗ trống",
+      "clozeDetail": "Ẩn các từ chính",
+      "translation": "Chỉ xem gợi ý",
+      "translationDetail": "Tự viết lại cả câu",
+      "dictation": "Nghe chép",
+      "dictationDetail": "Chỉ nghe rồi gõ lại",
+      "dictationNoVoice": "Hiện không đọc được câu"
+    },
+    "settings": {
+      "title": "Cài đặt luyện câu",
+      "readAloud": "Đọc thành tiếng",
+      "readAloudHint": "Nhấn {{key}} để nghe bất cứ lúc nào",
+      "readAloudHintNoKey": "Bấm loa ở trên cũng nghe được",
+      "readBy": "Đọc theo",
+      "sentence": "Câu",
+      "word": "Từ",
+      "readBySentence": "Dùng giọng đọc của máy tính này",
+      "readByWord": "Đọc từng từ khi bạn gõ. Cần có mạng",
+      "readByWordOffline": "Hiện không đọc được từ. Hãy kiểm tra mạng",
+      "readAloudWords": "Máy này không đọc được cả câu nên sẽ đọc từng từ khi bạn gõ. Thêm giọng tiếng Anh trong cài đặt hệ thống để đọc cả câu",
+      "readAloudNoVoice": "Hiện không đọc được câu. Kiểm tra mạng, hoặc thêm giọng tiếng Anh trong cài đặt hệ thống",
+      "keep": "Giữ lại chữ gõ sai",
+      "keepOff": "Hiện tại gõ sai sẽ xoá cả từ",
+      "keepOn": "Sửa bằng Backspace, hoặc nhấn Space để đi tiếp",
+      "strict": "Gõ cả dấu câu và chữ hoa",
+      "strictOff": "Hiện có thể bỏ qua",
+      "strictOn": "Tính mọi dấu câu và chữ hoa",
+      "keys": "Phím tắt",
+      "peek": "Giữ để xem từ hiện tại",
+      "lines": "Câu trước hoặc sau. Bấm chuột cũng được",
+      "skip": "Bỏ qua câu"
+    },
+    "readAloud": "Đọc câu",
+    "readWord": "Đọc từ",
+    "noWord": "Hiện không đọc được từ này. Kiểm tra mạng, hoặc chuyển sang đọc cả câu trong cài đặt.",
+    "noWordForDictation": "Hiện không đọc được từ nên không nghe chép được. Kiểm tra mạng, hoặc chuyển sang đọc cả câu trong cài đặt.",
+    "noVoice": "Hiện không đọc được câu này. Hãy kiểm tra mạng. Nếu thêm giọng tiếng Anh trong cài đặt hệ thống thì không cần mạng.",
+    "noVoiceForDictation": "Hiện không đọc được câu này nên không nghe chép được. Kiểm tra mạng, hoặc tạm chuyển sang chép lại.",
+    "useTranslation": "Chuyển sang điền chỗ trống",
+    "useCopy": "Chuyển sang chép lại",
+    "space": "Space",
+    "nextLine": "Tiếp",
+    "showResult": "Xem kết quả",
+    "focus": "Bấm vào đây để gõ tiếp",
+    "saveFailed": "Trình duyệt không lưu được kết quả vừa rồi. Có thể hết dung lượng hoặc không được phép lưu. Đừng đóng trang này.",
+    "saveAgain": "Thử lại",
+    "saved": "Đã lưu",
+    "result": {
+      "title": "Đã xong nhóm câu",
+      "perfect": "Xong nhóm câu, không sai lỗi nào",
+      "retryTitle": "Đã gõ lại",
+      "skipped": "Bạn đã bỏ qua cả nhóm",
+      "sentences": "câu",
+      "clean": "đúng ngay",
+      "trouble": "Các từ làm bạn vướng",
+      "mistakes": "Số lỗi: {{total}}",
+      "peeked": "Có xem đáp án",
+      "slow": "Mất khá lâu",
+      "tomorrow": "Ngày mai bắt đầu bằng ôn {{total}} câu.",
+      "more": "Nhóm tiếp",
+      "restart": "Làm lại từ nhóm 1",
+      "others": "Chọn bộ từ",
+      "retry": "Gõ lại {{total}} câu sai",
+      "finishedDictionary": "Bạn đã gõ hết các câu của bộ từ này.",
+      "earlier": "Đây là nhóm cuối. Tiếp theo là những câu trước đó bạn chưa gõ."
+    }
+  },
+  "autoSave": {
+    "title": "Tự động lưu",
+    "intro": "Dữ liệu luyện tập nằm trong trình duyệt và sẽ mất khi xoá dữ liệu hoặc cài lại. Lưu thêm một bản vào thư mục trên máy để an toàn.",
+    "label": "Tự động lưu vào thư mục",
+    "offDescription": "Lưu sau mỗi chương. Khi xoá dữ liệu hoặc cài lại trình duyệt, chỉ cần chọn lại thư mục là có lại tất cả.",
+    "howTo": "Tạo một thư mục mới trong Documents, ví dụ \"Qwerty Learner\", rồi chọn nó. Trình duyệt không cho chọn thẳng Documents, Desktop hoặc Downloads.",
+    "pick": "Chọn thư mục",
+    "change": "Đổi",
+    "stop": "Dừng",
+    "pickAgain": "Chọn lại",
+    "resume": "Tiếp tục tự lưu",
+    "retry": "Thử lại",
+    "on": "Đang tự lưu vào \"{{folder}}\"",
+    "saving": "Đang lưu…",
+    "savedAt": "Lưu gần nhất: {{time}}",
+    "notSavedYet": "Sẽ lưu sau khi xong chương tiếp theo",
+    "paused": "Cần bạn xác nhận để lưu vào \"{{folder}}\"",
+    "pausedHint": "Khi trình duyệt hỏi, chọn \"Cho phép mỗi lần truy cập\" để không bị hỏi lại.",
+    "missingTitle": "Không tìm thấy thư mục \"{{folder}}\"",
+    "missing": "Có thể thư mục đã bị xoá, đổi tên hoặc di chuyển. Dữ liệu vẫn còn trong trình duyệt này. Hãy chọn lại thư mục để tiếp tục lưu.",
+    "failedTitle": "Gần đây không lưu được vào \"{{folder}}\"",
+    "failed": "Có thể ổ đĩa đã đầy hoặc chương trình khác đang dùng tệp. Dữ liệu vẫn còn trong trình duyệt này.",
+    "denied": "Trình duyệt không cho phép nên chưa bật tự lưu.",
+    "cannotWrite": "Không ghi được vào thư mục này. Hãy thử thư mục khác.",
+    "stopped": "Đã dừng. Các tệp trong thư mục vẫn còn.",
+    "connected": "Từ giờ sẽ tự lưu vào \"{{folder}}\".",
+    "connectedEmpty": "Từ giờ sẽ tự lưu vào \"{{folder}}\". Thư mục này chưa có dữ liệu cũ.",
+    "connectedSame": "Từ giờ sẽ tự lưu vào \"{{folder}}\". Mọi thứ trong thư mục đã có sẵn ở đây.",
+    "foundInFolder": "\"{{folder}}\" có {{count}} bản sao lưu cũ",
+    "confirm": "Gộp và tự lưu",
+    "unreadable": "Không đọc được {{count}} tệp nên đã bỏ qua.",
+    "download": "Tải bản sao lưu mỗi tuần",
+    "downloadDescription": "Trình duyệt này không lưu được vào thư mục. Khi bật, một bản sao lưu sẽ được tải xuống; hãy kiểm tra trong thư mục Downloads. Sau đó mỗi tuần nhiều nhất một bản, khi có dữ liệu mới. Bản cũ không bị xoá, chỉ cần giữ bản mới nhất.",
+    "hint": "Đã từng luyện ở đây?",
+    "hintLink": "Lấy lại dữ liệu",
+    "restoreTitle": "Lấy lại dữ liệu",
+    "restoreIntro": "Bạn từng lưu dữ liệu vào thư mục hoặc lưu tệp sao lưu? Có thể lấy lại dữ liệu từ đó.",
+    "restoreIntroFile": "Chọn bản sao lưu đã lưu trước đây để lấy lại dữ liệu.",
+    "fromFile": "Khôi phục từ tệp sao lưu",
+    "fromFileDescription": "Tệp sao lưu (.gz) bạn đã lưu trong cài đặt. Tệp được gộp với dữ liệu ở đây, không bên nào bị mất.",
+    "restoreLabel": "Khôi phục từ thư mục",
+    "restoreDescription": "Chọn thư mục bạn đã dùng để tự lưu. Nếu cửa sổ mở sẵn bên trong thư mục và trông như trống, cứ bấm \"Select Folder\"."
+  },
+  "wordList": {
+    "place": "Từ {{number}} trên {{total}}",
+    "mistakes": "{{wrong}} từ có lỗi",
+    "oftenWrong": "Hay sai: {{wrong}} trong {{total}} lần gần nhất",
+    "wrongLetters": "Sai ở chữ thứ {{numbers}}",
+    "loading": "Đang tải các từ",
+    "playWord": "Nghe từ thứ {{number}}",
+    "showWord": "Hiện từ thứ {{number}}"
+  },
+  "article": {
+    "tabTitle": "Gõ bài đọc tiếng Anh",
+    "intro": "Chọn một bài, hoặc dán đoạn tiếng Anh của bạn.",
+    "goOn": "Tiếp tục",
+    "own": "Đã dán",
+    "showAll": "Xem cả {{total}}",
+    "picks": "Bài có những từ bạn đã luyện",
+    "practicedWords": "{{total}} từ đã luyện: {{words}}",
+    "library": "Thư viện",
+    "kind": "Thể loại",
+    "kinds": {
+      "all": "Tất cả",
+      "fable": "Ngụ ngôn",
+      "life": "Sức khoẻ và đời sống",
+      "classic": "Kinh điển",
+      "poem": "Thơ",
+      "speech": "Diễn văn",
+      "tech": "Công nghệ",
+      "story": "Truyện",
+      "nonfiction": "Phi hư cấu",
+      "science": "Khoa học thường thức"
+    },
+    "levels": {
+      "1": "Dễ",
+      "2": "Vừa",
+      "3": "Khó"
+    },
+    "levelCount": "{{level}} · {{total}} bài",
+    "part": "Phần {{number}}",
+    "partOf": "Phần {{number}} trên {{total}}",
+    "sentenceOf": "Câu {{number}} trên {{total}}",
+    "notStarted": "Chưa bắt đầu",
+    "done": "Đã xong",
+    "switchPart": "Đổi phần",
+    "others": "Bài khác",
+    "back": "Về danh sách bài",
+    "restart": "Làm lại từ đầu",
+    "delete": "Xoá",
+    "more": "Thêm về {{name}}",
+    "name": "Tên bài",
+    "deleted": "Đã xoá “{{name}}”.",
+    "sources": "Các bài thuộc phạm vi công cộng hoặc có giấy phép mở, nguồn ghi ở cuối mỗi bài. Bản dịch tiếng Trung do AI tạo và được ẩn trong giao diện tiếng Việt.",
+    "repositories": "Các bài lấy từ {{total}} kho mã nguồn mở",
+    "ai": "Phần tiếng Trung do AI dịch",
+    "separator": ", ",
+    "loadFailed": "Không tải được bài",
+    "saveFailed": "Trình duyệt không lưu được bài hoặc kết quả vừa rồi. Có thể hết dung lượng hoặc không được phép lưu. Đừng đóng trang này.",
+    "partDone": "Đã xong phần {{number}}",
+    "stuck": "Bị vướng ở",
+    "nextPart": "Phần tiếp",
+    "box": {
+      "nothing": "Không có tiếng Anh để gõ. Chữ Hán, liên kết và emoji không gõ được nên đã bị bỏ."
+    },
+    "edit": {
+      "title": "Sửa bài",
+      "save": "Lưu",
+      "menu": "Sửa",
+      "resumed": "Đã khôi phục các thay đổi chưa lưu.",
+      "discard": "Bỏ các thay đổi"
+    },
+    "exercise": {
+      "untyped": "Các câu bạn bỏ qua",
+      "missed": "Lần nữa"
+    },
+    "settings": {
+      "title": "Cài đặt bài đọc",
+      "translation": "Hiện bản dịch",
+      "translationDetail": "Chưa có bản dịch tiếng Việt cho các bài",
+      "noTranslation": "Bài này không có bản dịch"
+    },
+    "removed": {
+      "chinese": "chữ Hán",
+      "links": "liên kết ({{total}})",
+      "times": "mốc thời gian ({{total}})",
+      "bullets": "dấu đầu dòng ({{total}})",
+      "footnotes": "chú thích ({{total}})",
+      "emoji": "emoji ({{total}})",
+      "symbols": "ký hiệu không có phím ({{total}})"
+    },
+    "notice": {
+      "resumed": "Tiếp tục từ câu {{number}}.",
+      "pastedBeforeAt": "Bạn đã dán bài này rồi. Tiếp tục từ câu {{number}}.",
+      "pastedBefore": "Bạn đã dán bài này rồi.",
+      "removed": "Đã bỏ: {{list}}.",
+      "code": "Đoạn này giống mã lập trình. Mỗi dòng là một câu, có thể bỏ qua ký hiệu.",
+      "cut": "Bài quá dài. Chỉ giữ khoảng 50.000 từ đầu.",
+      "unsavedEdit": "Thay đổi chưa được lưu. Chúng vẫn còn khi bạn sửa lại.",
+      "editAgain": "Sửa tiếp"
+    },
+    "result": {
+      "finished": "Đã gõ xong bài",
+      "exercise": "Đã gõ lại",
+      "open": "Còn {{total}} câu",
+      "skipped": "Bạn đã bỏ qua tất cả",
+      "skippedSome": ", bỏ qua {{total}} câu",
+      "before": "Lần trước {{value}}",
+      "typeRest": "Gõ {{total}} câu còn lại",
+      "typeSkipped": "Gõ {{total}} câu đã bỏ qua",
+      "next": "Tiếp theo: {{name}}",
+      "again": "Gõ lại lần nữa",
+      "againCloze": "Gõ lại, có chỗ trống",
+      "source": "Tác giả: {{by}}. Văn bản lấy từ",
+      "original": "Bản gốc",
+      "changes": "Thay đổi: {{list}}"
+    },
+    "license": "Giấy phép {{name}}",
+    "licenses": {
+      "Public domain": "Phạm vi công cộng"
+    },
+    "changes": {
+      "markup": "đã bỏ liên kết và phần nhấn mạnh",
+      "omission": "đã rút gọn"
+    },
+    "notices": "Thông tin giấy phép",
+    "search": {
+      "label": "Tìm bài",
+      "placeholder": "Tên bài, tác giả hoặc thể loại",
+      "clear": "Xoá tìm kiếm",
+      "found": "Tìm thấy {{total}}",
+      "none": "Không tìm thấy \"{{query}}\"",
+      "noneHint": "Thử từ khác, hoặc dán đoạn tiếng Anh của bạn.",
+      "results": "Kết quả"
+    },
+    "aiEnglish": "Phần tiếng Anh do AI dịch",
+    "paste": {
+      "open": "Dán đoạn tiếng Anh của bạn",
+      "title": "Dán đoạn tiếng Anh của bạn",
+      "text": "Tiếng Anh",
+      "start": "Bắt đầu",
+      "goOn": "Tiếp tục",
+      "placeholder": "Nhấn {{key}} để dán, hoặc gõ tiếng Anh vào đây.",
+      "detail": "Chữ Hán, liên kết, số dòng và dấu xuống dòng thừa sẽ được bỏ.",
+      "view": "Phiên bản văn bản",
+      "views": {
+        "text": "Đã dọn",
+        "original": "Bản gốc"
+      },
+      "canEdit": "Bấm vào văn bản để sửa",
+      "size": "{{words}} từ, {{sentences}} câu",
+      "parts": "{{total}} phần",
+      "comma": ", ",
+      "clutter": "{{total}} dòng giống menu, nút hoặc bảng. Chúng có màu xám.",
+      "showClutter": "Hiện",
+      "removeClutter": "Bỏ",
+      "clutterRemoved": "Đã bỏ {{total}} dòng.",
+      "replaced": "Đã thay bằng văn bản mới.",
+      "originalCut": "Bản gốc khá dài. Ở đây chỉ hiện phần đầu.",
+      "draft": "Chưa bắt đầu, {{words}} từ",
+      "discard": "Xoá bản nháp",
+      "discarded": "Đã xoá bản nháp.",
+      "draftReplaced": "Đã thay cho văn bản bạn chưa bắt đầu.",
+      "noEnglish": "Nội dung vừa dán không có tiếng Anh nên không có gì thay đổi."
+    }
+  },
+  "importDict": {
+    "title": "Nhập bộ từ",
+    "input": {
+      "lead": "Chọn tệp Excel, hoặc dán danh sách từ bên dưới. Mỗi dòng một từ hoặc cụm từ, có nghĩa hay không đều được; nghĩa và phiên âm còn thiếu sẽ được điền giúp.",
+      "label": "Danh sách từ",
+      "placeholder": "abandon\ttừ bỏ\ntake off  cất cánh; cởi ra\nresilience",
+      "chooseFile": "Chọn tệp",
+      "fileHint": "Excel (.xlsx), CSV hoặc TXT. Bạn cũng có thể kéo thả tệp vào đây.",
+      "lines_one": "{{count}} dòng",
+      "lines_other": "{{count}} dòng",
+      "next": "Tiếp",
+      "problem": {
+        "oldExcel": "Bảng tính này dùng định dạng cũ nên không đọc được. Hãy mở bằng Excel hoặc WPS rồi lưu thành .xlsx, hoặc sao chép cột từ và nghĩa rồi dán ở trên.",
+        "locked": "Tệp Excel này có mật khẩu. Hãy mở ra, lưu bản không mật khẩu rồi chọn lại, hoặc sao chép các từ và dán ở trên.",
+        "broken": "Không mở được tệp này, có thể tệp bị hỏng. Hãy mở bằng Excel hoặc WPS, lưu lại rồi chọn, hoặc sao chép các từ và dán ở trên.",
+        "empty": "Không tìm thấy từ nào trong tệp này.",
+        "offline": "Chưa tải được phần đọc tệp Excel. Kiểm tra kết nối mạng rồi chọn lại tệp.",
+        "unreadable": "Không đọc được loại tệp này. Hãy chọn tệp Excel (.xlsx), CSV hoặc TXT.",
+        "tooLarge": "Tệp quá lớn. Mỗi bộ từ chứa tối đa 20.000 từ; hãy chia thành nhiều tệp."
+      },
+      "reading": "Đang đọc…",
+      "andMore": "{{names}} và các mục khác (tổng {{count}})",
+      "leftOut": {
+        "sheets": "Các trang tính không được nhập: {{names}}",
+        "columns": "Các cột không dùng: {{names}}",
+        "rows": "Được coi là tiêu đề nên không nhập: {{names}}",
+        "errors_one": "{{count}} ô bị lỗi hoặc có công thức chưa ra kết quả. Hãy sửa trong Excel, lưu lại rồi nhập lần nữa.",
+        "errors_other": "{{count}} ô bị lỗi hoặc có công thức chưa ra kết quả. Hãy sửa trong Excel, lưu lại rồi nhập lần nữa."
+      },
+      "nameSeparator": ", "
+    },
+    "ai": {
+      "title": "Nhờ AI sắp xếp giúp",
+      "subtitle": "cho ghi chú lộn xộn, ảnh hoặc PDF",
+      "step1": "Sao chép đoạn dưới đây, gửi cho AI bạn đang dùng kèm nội dung của bạn (văn bản, ảnh hoặc tệp).",
+      "step2": "Khi AI làm xong, sao chép câu trả lời.",
+      "step3": "Quay lại đây và dán vào ô ở trên.",
+      "promptLabel": "Đoạn gửi cho AI",
+      "copy": "Sao chép đoạn này",
+      "copied": "Đã sao chép",
+      "copyFailed": "Không sao chép được. Hãy bôi đen đoạn trên rồi sao chép.",
+      "prompt": "Hãy chuyển nội dung tôi gửi bên dưới thành một danh sách từ. Tôi sẽ nhập nó vào ứng dụng học từ vựng.\n\nQuy tắc:\n1. Mỗi dòng một từ hoặc cụm từ, theo dạng: tiếng Anh | nghĩa\n2. Phần tiếng Anh chỉ ghi từ hoặc cụm từ: sửa lỗi gõ rõ ràng, viết thường với từ thông thường, không đánh số, không ghi phiên âm.\n3. Nghĩa viết bằng tiếng Việt kèm từ loại (n. v. adj. ...), 1 đến 3 nghĩa thông dụng nhất, ngắn gọn. Dùng nghĩa tôi đã cho; từ nào chưa có thì điền giúp.\n4. Nếu nội dung có chia nhóm (như Unit 1, Day 2), thêm một dòng riêng trước mỗi nhóm: # tên nhóm\n5. Bỏ những gì không phải từ: phụ tố, mẹo nhớ, câu ví dụ, số trang, ghi chú. Từ lặp lại chỉ giữ một lần.\n6. Không bỏ sót từ nào và không thêm từ tôi không đưa. Xuất đầy đủ dù dài, không lược bớt.\n7. Đặt kết quả trong một khối mã, không viết gì ngoài khối đó.\n\nVí dụ kết quả:\n```\n# Unit 1\nabandon | v. từ bỏ; bỏ rơi\ntake off | cất cánh; cởi ra\n```\n\nNội dung của tôi:"
+    },
+    "check": {
+      "defaultName": "Bộ từ của tôi",
+      "name": "Tên",
+      "byGroups_one": "Dùng các nhóm của tôi làm chương ({{count}} nhóm)",
+      "byGroups_other": "Dùng các nhóm của tôi làm chương ({{count}} nhóm)",
+      "filters": "Chọn dòng để hiện",
+      "filter": {
+        "all": "Tất cả {{count}}",
+        "issues": "Cần xem lại {{count}}",
+        "noMeaning": "Chưa có nghĩa {{count}}"
+      },
+      "filling": "Đang điền nghĩa…",
+      "filled_one": "Đã điền {{count}} nghĩa",
+      "filled_other": "Đã điền {{count}} nghĩa",
+      "merged_one": "Đã gộp {{count}} từ lặp",
+      "merged_other": "Đã gộp {{count}} từ lặp",
+      "separator": " · ",
+      "empty": "Không còn gì ở đây.",
+      "rows": "Các từ đã đọc được",
+      "row": "dòng {{number}}",
+      "wordOf": "Từ ở dòng {{number}}",
+      "meaningOf": "Nghĩa của {{word}}",
+      "remove": "Bỏ {{word}}",
+      "restore": "Khôi phục {{word}}",
+      "removeTitle": "Bỏ dòng này",
+      "restoreTitle": "Khôi phục dòng này",
+      "note": {
+        "noWord": "Không tìm thấy từ",
+        "chinese": "Có chữ Hán trong từ",
+        "affix": "Giống phụ tố",
+        "tooLong": "Quá dài so với một từ",
+        "symbol": "Ký hiệu lạ",
+        "oneCell": "Từ cùng một ô",
+        "ditto": "Giống dòng trên?",
+        "duplicate": "Bị lặp",
+        "filled": "Đã điền giúp",
+        "fromForm": "Theo {{word}}",
+        "noMeaning": "Chưa có nghĩa"
+      },
+      "back": "Quay lại",
+      "backConfirm": "Bấm lần nữa để bỏ các thay đổi",
+      "save_one": "Lưu {{count}} từ và luyện",
+      "save_other": "Lưu {{count}} từ và luyện",
+      "saving": "Đang lưu…",
+      "saveFailed": "Không lưu được. Vui lòng thử lại.",
+      "tooMany": "Mỗi bộ từ chứa tối đa {{max}} từ; bộ này có {{count}}. Hãy chia nhỏ."
+    }
+  },
+  "ownDict": {
+    "title": "Sửa bộ từ",
+    "missing": "Không tìm thấy bộ từ này",
+    "missingDetail": "Có thể bộ từ đã bị xoá. Bạn khôi phục được trong \"Bộ từ của tôi\".",
+    "search": "Tìm trong bộ từ này",
+    "words": "Các từ",
+    "noResults": "Không tìm thấy gì.",
+    "toGallery": "Đến danh sách bộ từ",
+    "savedAtOnce": "Thay đổi được lưu tự động",
+    "saveFailed": "Không lưu được. Vui lòng thử lại.",
+    "lastWord": "Đây là từ cuối cùng. Nếu không cần nữa, hãy xoá cả bộ từ.",
+    "removed": "Đã bỏ {{word}}",
+    "remove": "Bỏ {{word}}",
+    "removeTitle": "Bỏ từ này",
+    "wordOf": "Từ {{word}}",
+    "notSaved": "Chưa lưu: {{reason}}",
+    "add": "Thêm",
+    "newWord": "Từ mới",
+    "newMeaning": "Nghĩa, để trống sẽ được điền giúp",
+    "full": "Mỗi bộ từ chứa tối đa {{max}} từ.",
+    "phonetic": "Phiên âm",
+    "delete": "Xoá bộ từ",
+    "deleteQuestion": "Xoá \"{{name}}\"? Dữ liệu luyện tập vẫn giữ lại, và bạn có thể khôi phục sau.",
+    "deleteConfirm": "Xoá",
+    "keep": "Giữ lại",
+    "duplicate": "đã có trong bộ từ"
+  },
+  "autoReview": {
+    "title": "Tự động ôn",
+    "part": "Ôn tập",
+    "description": "Cuối mỗi chương ôn thêm vài từ đã học",
+    "tooltipOn": "Đang bật tự động ôn: cuối mỗi chương ôn thêm vài từ đã học",
+    "tooltipOff": "Bật tự động ôn: cuối mỗi chương ôn thêm vài từ đã học",
+    "note": "Đã xong {{name}}. Tiếp theo ôn {{total}} từ: nhìn nghĩa rồi gõ.",
+    "noteMissed": "Đã xong {{name}}. Tiếp theo là {{total}} từ bạn vừa sai: nhìn nghĩa rồi gõ.",
+    "noteOnPhone": "Xong từ mới. Ôn {{total}} từ: nhìn nghĩa rồi gõ",
+    "noteMissedOnPhone": "Xong từ mới. Gõ lại {{total}} từ vừa sai: nhìn nghĩa rồi gõ",
+    "peek": "Không nhớ? Giữ {{key}} để xem đáp án",
+    "peekWithoutHotkey": "Không nhớ? Rê chuột lên từ để xem đáp án",
+    "result": "Đã ôn {{total}}, nhớ {{recalled}}. Các từ còn lại sẽ quay lại ngày mai",
+    "resultAllRecalled": "Đã ôn {{total}}, nhớ hết",
+    "dayDone": ". Đã xong phần ôn hôm nay",
+    "forgotten": "Chưa nhớ",
+    "skippedChapter": "Đã bỏ qua {{name}}: bạn đã biết hết các từ",
+    "skippedChapters": "Đã bỏ qua {{total}} chương: bạn đã biết hết các từ",
+    "practiceAnyway": "Vẫn luyện",
+    "tip": "Thử tự động ôn: cuối mỗi chương ôn thêm vài từ đã học.",
+    "turnOn": "Bật",
+    "turnedOn": "Tự động ôn áp dụng từ chương sau. Có thể tắt ở thanh trên cùng.",
+    "turnedOnPhone": "Tự động ôn áp dụng từ chương sau. Có thể tắt trong menu.",
+    "noThanks": "Không, cảm ơn"
+  },
+  "missedPractice": {
+    "title": "Lần nữa",
+    "start": "Luyện lại {{total}} từ này",
+    "note": "Gõ từ trí nhớ. Giữ {{key}} để xem đáp án",
+    "noteWithoutHotkey": "Gõ từ trí nhớ. Rê chuột lên từ để xem đáp án",
+    "noteOnPhone": "Gõ từ trí nhớ. Giữ dòng chữ để xem",
+    "allRight": "Nhớ đúng cả {{total}} từ",
+    "allTyped": "Gõ đúng cả {{total}} từ",
+    "left": "Đúng {{right}}, còn {{total}}",
+    "skipped": "đã bỏ qua",
+    "peeked": "Không sai. Số lần xem đáp án: {{total}}"
+  },
+  "phone": {
+    "practiced": "Đã luyện",
+    "takeSettings": "Dùng luôn cài đặt của bản sao lưu",
+    "clear": "Xoá",
+    "recordsHere": "Dữ liệu trên điện thoại này",
+    "saveImage": "Lưu hình",
+    "saveOrShare": "Lưu hoặc chia sẻ",
+    "drawingImage": "Đang vẽ hình…",
+    "shareAgain": "Hình đã sẵn sàng. Hãy bấm nút lần nữa.",
+    "pressImageInstead": "Không lưu được ở đây. Hãy nhấn giữ hình lớn.",
+    "pressImage": "Bạn cũng có thể nhấn giữ hình để lưu.",
+    "chapterSquares": "Chạm vào ô để xem chương.",
+    "keyboard": "Bàn phím",
+    "about": "Giới thiệu",
+    "computerPage": "Dùng giao diện máy tính",
+    "row": {
+      "dictation": "Nhớ từ",
+      "listen": "Nghe",
+      "prev": "Trước",
+      "saved": "Lưu",
+      "known": "Đã biết"
+    },
+    "splitKeys": "Tách đôi bàn phím",
+    "ownDictsDetail": "Nhập danh sách từ trên máy tính, lưu bản sao lưu ở đó, rồi nhập vào phần cài đặt trên điện thoại này.",
+    "menu": "Menu",
+    "typingSounds": "Tiếng phím và âm báo",
+    "listenAgain": "Nghe lại",
+    "typeRevealed": "Chép lại một lần rồi đi tiếp",
+    "recallTip": "Giữ dòng chữ để xem",
+    "resumed": "Tiếp tục từ thứ {{number}}",
+    "prevWord": "Từ trước",
+    "nextWord": "Từ sau",
+    "prevLine": "Câu trước",
+    "texts": "Câu và bài đọc",
+    "voice": {
+      "sentence": "Dùng giọng đọc của điện thoại",
+      "words": "Điện thoại này không đọc được cả câu nên sẽ đọc từng từ",
+      "listen": "Hoặc chạm vào loa để nghe lại"
+    },
+    "paste": {
+      "place": "Nhấn giữ vào đây để dán",
+      "paste": "Dán",
+      "tidy": "Dọn gọn",
+      "again": "Dán đoạn khác",
+      "moreLines": "Thêm {{total}} câu",
+      "blocked": "Không đọc được bộ nhớ tạm. Hãy nhấn giữ ô ở trên để dán."
+    },
+    "short": {
+      "chapter": "Ch. {{number}}",
+      "group": "Nh. {{number}}",
+      "part": "{{number}}/{{total}}",
+      "line": "{{number}}/{{total}}",
+      "again": "Lần nữa",
+      "review": "Ôn tập"
+    },
+    "otherDictionary": "Chọn bộ từ khác",
+    "review": "Ôn tập",
+    "dictionaries": "Bộ từ",
+    "allSettings": "Tất cả cài đặt",
+    "muteTip": "Không có tiếng? Kiểm tra nút tắt tiếng của điện thoại",
+    "turn": "Xoay dọc điện thoại để tiếp tục",
+    "turnDetail": "Vị trí của bạn vẫn được giữ",
+    "needsComputer": "Bộ từ này cần dùng máy tính",
+    "needsComputerDetail": "Bàn phím trên điện thoại ở đây chỉ có 26 chữ cái Latinh.",
+    "homeScreen": {
+      "title": "Thêm trang này vào màn hình chính để giữ dữ liệu",
+      "detail": "Safari có thể xoá dữ liệu của trang lâu không mở. Chạm nút chia sẻ, chọn “Thêm vào MH chính” rồi mở từ đó. Dữ liệu ở đó bắt đầu từ số không, nên hãy lưu bản sao lưu trước rồi nhập vào.",
+      "save": "Lưu bản sao lưu",
+      "close": "Đã hiểu"
+    },
+    "practiceSettings": "Luyện tập",
+    "dictationDetail": "Nhìn nghĩa rồi gõ từ",
+    "records": "Dữ liệu",
+    "recordsStay": "Dữ liệu từ máy tính hoặc trình duyệt khác không tự chuyển sang.",
+    "importBackup": "Nhập bản sao lưu",
+    "backToPractice": "Quay lại",
+    "practicing": "Luyện tập",
+    "startDetail": "Không cần tài khoản",
+    "notHere": {
+      "practice": "Luyện từ",
+      "importDict": {
+        "title": "Nhập từ",
+        "reason": "Cần máy tính để nhập từ",
+        "detail": "Chọn tệp và kiểm tra từ trên máy tính dễ hơn. Sao chép liên kết này để mở trên máy tính."
+      },
+      "ownDict": {
+        "title": "Bộ từ của bạn",
+        "reason": "Cần máy tính để sửa bộ từ",
+        "detail": "Sửa xong, hãy lưu bản sao lưu trên máy tính rồi nhập vào điện thoại để luyện ở đây."
+      },
+      "yearReview": {
+        "title": "Nhìn lại năm qua",
+        "reason": "Phần này nằm trên máy tính của bạn",
+        "detail": "Nó dùng dữ liệu của máy tính đó. Sao chép liên kết này để mở trên máy tính."
+      }
+    }
+  },
+  "dailyWords": {
+    "title": "5 từ mỗi ngày",
+    "place": "Từ {{number}} trên {{total}}",
+    "more": "Thêm từ",
+    "menu": {
+      "new": "Đoán từ qua các cụm từ",
+      "started": "Chơi tiếp các từ hôm nay",
+      "done": "Hôm nay đã xong. Vẫn còn từ để chơi thêm"
+    },
+    "tier": {
+      "label": "Độ khó",
+      "easy": "Dễ",
+      "standard": "Vừa",
+      "hard": "Khó",
+      "easyDetail": "Hai cụm từ và bốn từ để chọn",
+      "standardDetail": "Có sẵn nghĩa và chữ cái đầu",
+      "hardDetail": "Chỉ có cụm từ, bắt đầu từ cách dùng ít gặp nhất",
+      "current": "Độ khó: {{name}}"
+    },
+    "start": {
+      "easy": "Từ nào điền được vào tất cả chỗ trống?",
+      "standard": "Các chỗ trống là cùng một từ. Đây là chữ cái đầu",
+      "hard": "Nghĩ ra từ ở chỗ trống rồi gõ"
+    },
+    "take": {
+      "clue": "Thêm cụm từ",
+      "translation": "Gợi ý nghĩa",
+      "sentence": "Xem một câu",
+      "letters": "Nửa số chữ cái",
+      "options": "Bốn lựa chọn",
+      "translationAndLetter": "Nghĩa và chữ cái đầu",
+      "answer": "Xem đáp án"
+    },
+    "given": {
+      "clue": "Đây là một cụm từ khác",
+      "translation": "Đây là gợi ý nghĩa",
+      "sentence": "Đây là một câu",
+      "letters": "Đây là một nửa số chữ cái",
+      "options": "Chọn một trong bốn từ này",
+      "translationAndLetter": "Đây là nghĩa và chữ cái đầu"
+    },
+    "wrong": "Không phải {{word}}.",
+    "alsoFits": "{{word}} cũng hợp, nhưng đáp án là từ khác.",
+    "tryAgain": "Thử lại",
+    "spelling": "Gần đúng rồi. Xem lại chính tả: {{letters}}",
+    "check": "Kiểm tra",
+    "erase": "Xoá",
+    "keySpace": "Space",
+    "gap": "Chỗ trống {{total}} chữ",
+    "tried": "Các từ đã thử",
+    "options": "Chọn một trong bốn từ",
+    "guessedAtOnce": "Không cần gợi ý nào",
+    "missed": "Từ này cần nhớ",
+    "otherUse": "Cách dùng khác",
+    "next": "Từ tiếp",
+    "showResults": "Kết quả",
+    "result": {
+      "title": "Đoán đúng {{count}}",
+      "detail": "{{tier}}, số gợi ý đã dùng: {{hints}}.",
+      "tryHarder": "Dễ quá? Lần sau thử mức \"{{tier}}\" nhé.",
+      "tryEasier": "Nếu thấy khó, hãy thử mức \"{{tier}}\".",
+      "noHint": "Không gợi ý",
+      "missed": "Chưa đoán được",
+      "addWord": "Lưu từ",
+      "added": "Đã lưu",
+      "addLabel": "Lưu {{word}}",
+      "removeLabel": "Bỏ lưu {{word}}",
+      "tomorrow": "Ngày mai có năm từ mới. Trong lúc chờ, vẫn còn từ của CET-4.",
+      "newDay": "Ngày mới rồi, có năm từ mới.",
+      "today": "Năm từ hôm nay",
+      "allPlayed": "Bạn đã chơi hết các từ. Ngày mai quay lại nhé.",
+      "more": "Thêm năm từ",
+      "copy": "Sao chép kết quả",
+      "copied": "Đã sao chép, không kèm đáp án",
+      "copyFailed": "Không sao chép được",
+      "copyText": "{{title}} · {{tier}}\nĐoán đúng {{count}}/{{total}}, số gợi ý: {{hints}}\n{{marks}}",
+      "hints": "Gợi ý: {{count}}",
+      "detailNone": "{{tier}}."
+    },
+    "loadFailed": "Không tải được các từ",
+    "loadFailedDetail": "Kiểm tra kết nối mạng rồi thử lại.",
+    "guessed": "Đoán đúng. Số gợi ý đã dùng: {{count}}"
+  },
+  "memorize": {
+    "title": "Thẻ từ",
+    "loadFailed": "Không tải được các từ",
+    "loadFailedDetail": "Kiểm tra kết nối mạng rồi thử lại. Phần đã làm vẫn được giữ.",
+    "saveFailed": "Trình duyệt chưa lưu được câu trả lời vừa rồi. Sẽ thử lại ở từ tiếp theo",
+    "start": {
+      "title": "Hôm nay: {{total}} từ",
+      "reviews": "{{total}} từ cần ôn",
+      "news": "{{total}} từ mới",
+      "minutes": "khoảng {{total}} phút",
+      "how": "Nhìn từ, nhớ nghĩa rồi lật thẻ kiểm tra. Từ đã quên sẽ quay lại ngay sau đó và cả ngày mai. Từ đã nhớ sẽ quay lại sau vài ngày, mỗi lần một xa hơn.",
+      "howSpell": "Khi đã quen từ, bạn sẽ nhìn nghĩa rồi gõ từ.",
+      "source": "Từ mới lấy từ “{{name}}”",
+      "behind": "Nhiều từ đã đến hạn ôn. Hãy ôn trước; hôm nay chưa có từ mới.",
+      "go": "Bắt đầu",
+      "change": "Đổi bộ từ"
+    },
+    "kind": {
+      "fresh": "Mới",
+      "met": "Đã luyện",
+      "review": "Ôn tập",
+      "again": "Lần nữa"
+    },
+    "flip": "Xem đáp án",
+    "keySpace": "Space",
+    "forgotten": "Quên",
+    "recalled": "Nhớ",
+    "againSoon": "lát nữa quay lại",
+    "tomorrow": "ngày mai quay lại",
+    "inDays": "quay lại sau {{count}} ngày",
+    "copy": "Nhìn từ và gõ lại một lần",
+    "spell": "Nhìn nghĩa rồi gõ từ",
+    "giveUp": "Không nhớ",
+    "shown": "Hãy gõ hết từ. Lát nữa từ này quay lại",
+    "spelled": "Đúng, {{when}}",
+    "missed": "Không sao, lát nữa từ này quay lại",
+    "next": "Tiếp",
+    "known": "Tôi đã nắm chắc",
+    "knownDone": "“{{word}}” được đánh dấu đã biết và sẽ không quay lại",
+    "undo": "Hoàn tác",
+    "undoLast": "Hoàn tác từ vừa rồi",
+    "progress": "Tiến độ hôm nay",
+    "done": {
+      "title": "Hôm nay đã xong: {{total}} từ",
+      "titleNone": "Hôm nay không có từ nào",
+      "detail": "Nhớ ngay {{recalled}} từ",
+      "detailNew": "{{total}} từ mới",
+      "streak": "Liên tiếp: {{total}} ngày",
+      "tomorrow": "Ngày mai đến hạn: {{total}} từ.",
+      "tomorrowNone": "Ngày mai không có từ đến hạn.",
+      "left": "Còn {{total}} từ đến hạn. Học tiếp nếu bạn có thời gian.",
+      "forgotten": "Lúc đầu bị quên",
+      "more": "Thêm {{total}} từ",
+      "moreReviews": "Ôn thêm",
+      "back": "Quay lại luyện tập",
+      "noMore": "Bạn đã học hết bộ từ này. Hãy chọn bộ khác trong thư viện.",
+      "noMoreWordBook": "Không còn từ tiếng Anh mới trong các từ đã lưu.",
+      "notEnglish": "Trang này chỉ dành cho từ tiếng Anh, còn bạn đang luyện ngôn ngữ khác. Hãy chọn một bộ từ tiếng Anh để có từ mới.",
+      "gallery": "Mở thư viện bộ từ",
+      "open": "Chi tiết {{word}}",
+      "wordBookEmpty": "Chưa có từ tiếng Anh nào được lưu. Các từ bạn lưu khi luyện sẽ vào đây. Trong lúc đó, có thể lấy từ mới từ một bộ từ.",
+      "useDict": "Dùng bộ từ"
+    },
+    "settings": {
+      "title": "Cài đặt",
+      "newPerDay": "Số từ mới mỗi ngày",
+      "load5": "Nếu học mỗi ngày, sau hai tháng sẽ có khoảng 30 lượt ôn mỗi ngày, tức 6 phút. Khi cần ôn nhiều, từ mới sẽ ít đi.",
+      "load10": "Nếu học mỗi ngày, sau hai tháng sẽ có khoảng 60 lượt ôn mỗi ngày, tức 12 phút. Khi cần ôn nhiều, từ mới sẽ ít đi.",
+      "load20": "Nếu học mỗi ngày, sau hai tháng sẽ có khoảng 120 lượt ôn mỗi ngày, tức 24 phút. Khi cần ôn nhiều, từ mới sẽ ít đi.",
+      "goal": "Mục tiêu",
+      "know": "Nhận ra",
+      "spell": "Viết được",
+      "knowDetail": "Luôn nhìn từ rồi nhớ nghĩa. Hợp với người chủ yếu cần đọc.",
+      "spellDetail": "Lúc đầu nhìn từ. Khi quen hơn thì nhìn nghĩa rồi gõ từ.",
+      "source": "Lấy từ mới từ",
+      "dict": "Bộ từ hiện tại",
+      "wordBook": "Từ đã lưu",
+      "sourceDetail": "Từ bạn đã gõ trong các chương sẽ được học trước.",
+      "load30": "Nếu học mỗi ngày, sau hai tháng sẽ có khoảng 180 lượt ôn mỗi ngày, tức 36 phút. Khi cần ôn nhiều, từ mới sẽ ít đi.",
+      "load50": "Nếu học mỗi ngày, sau hai tháng sẽ có khoảng 300 lượt ôn mỗi ngày, tức một giờ. Khi cần ôn nhiều, từ mới sẽ ít đi.",
+      "sound": "Đọc thành tiếng",
+      "soundDetail": "Đọc từ trước, rồi đọc ví dụ khi hiện đáp án. Dùng chung cài đặt với phần luyện tập."
+    },
+    "pace": {
+      "learned": "Đã thuộc {{learned}} / {{total}} từ của {{name}}",
+      "measured": "Với tốc độ này còn khoảng {{time}}",
+      "planned": "Mỗi ngày {{count}} từ mới, về sau ít dần, sẽ mất khoảng {{time}}",
+      "finished": "Đã thuộc hết",
+      "days_one": "{{count}} ngày",
+      "days_other": "{{count}} ngày",
+      "months_one": "{{count}} tháng",
+      "months_other": "{{count}} tháng",
+      "learnedOnly": "Đã thuộc {{learned}} / {{total}} từ"
+    },
+    "list": {
+      "title": "Từ đã học",
+      "sorted": "Xếp theo lần ôn tới",
+      "search": "Tìm từ hoặc nghĩa",
+      "clear": "Xoá tìm kiếm",
+      "found": "Tìm thấy {{total}}",
+      "none": "Không tìm thấy “{{query}}”",
+      "noneDetail": "Ở đây chỉ có những từ đã được hỏi trên thẻ hoặc bạn đã gõ từ trí nhớ.",
+      "due": "Đến hạn",
+      "tomorrow": "Ngày mai",
+      "inDays_one": "Sau {{count}} ngày",
+      "inDays_other": "Sau {{count}} ngày",
+      "next": "Lần ôn tới: {{date}}",
+      "empty": "Chưa học từ nào",
+      "emptyDetail": "Các từ đã được hỏi trên thẻ sẽ hiện ở đây kèm ngày ôn tới.",
+      "begin": "Đến thẻ từ",
+      "back": "Về thẻ từ",
+      "unavailable": "Không đọc được dữ liệu"
+    },
+    "senses": "Các nghĩa thường gặp"
+  }
+}

@@ -1,5 +1,6 @@
 import { GROUP_LENGTH } from './session'
 import { CHAPTER_LENGTH } from '@/constants'
+import { isVietnamese } from '@/i18n/vietnamese'
 import { idDictionaryMap } from '@/resources/dictionary'
 import type { Word, WordExample } from '@/typings'
 import { findTypedWords } from '@/utils/exampleWord'
@@ -44,7 +45,9 @@ export async function loadSentences(dictId: string): Promise<Map<string, Sentenc
     )
       return
     texts.add(example.en)
-    sentences.set(word.name, { ...example, word, chapter: getChapterOf(dictId, index) })
+    // Without a translation of the sentence, the meaning of its word is the hint.
+    const zh = isVietnamese() ? `${word.name}: ${word.trans.join('; ')}` : example.zh
+    sentences.set(word.name, { ...example, zh, word, chapter: getChapterOf(dictId, index) })
   })
   return sentences
 }

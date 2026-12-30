@@ -21,6 +21,7 @@ import { LoadingUI } from '@/components/Loading'
 import PageContent from '@/components/PageContent'
 import PracticeSidebar from '@/components/PracticeSidebar'
 import { Button } from '@/components/ui/button'
+import { DEFAULT_DICT_ID } from '@/constants/defaultDict'
 import { useIsPhone } from '@/hooks/useIsPhone'
 import { useStableCallback } from '@/hooks/useStableCallback'
 import { preloadPages } from '@/pages'
@@ -87,7 +88,7 @@ const App: React.FC = () => {
   useEffect(() => {
     // currentDictInfoAtom 找不到词典时会返回 cet4，此时两个 id 不一致
     if (currentDictInfoId === currentDictId) return
-    const reset = () => openChapter({ dictId: 'cet4', chapter: 0, progress: null, ...getSavedPlace('cet4') })
+    const reset = () => openChapter({ dictId: DEFAULT_DICT_ID, chapter: 0, progress: null, ...getSavedPlace(DEFAULT_DICT_ID) })
     if (!isCustomDictId(currentDictId)) {
       reset()
       return

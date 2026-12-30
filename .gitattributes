@@ -8,3 +8,5 @@ public/about/** linguist-generated
 *.ico binary
 *.wav binary
 *.woff2 binary
+*.bat text eol=crlf
+*.sh text eol=lf

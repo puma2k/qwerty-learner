@@ -65,10 +65,10 @@ export function useArticleResults(props: ArticleResultsProps) {
     }
   }, [article])
 
-  const getName = ({ title, titleZh }: LibraryArticle) => (i18n.language === 'en' ? title : titleZh)
+  const getName = ({ title, titleZh }: LibraryArticle) => (i18n.language !== 'zh' ? title : titleZh)
   const shareSource = useMemo(
     () => ({
-      name: (library ? (i18n.language === 'en' ? library.title : library.titleZh) : text?.name) ?? '',
+      name: (library ? (i18n.language !== 'zh' ? library.title : library.titleZh) : text?.name) ?? '',
       wpm,
       accuracy,
       seconds,

@@ -30,7 +30,7 @@ export default function MoreMenu() {
   const { t, i18n } = useTranslation()
   // Written in the language it switches to, so that people who cannot read the current one can find it.
   const nextLanguage =
-    i18n.language === 'en' ? ({ id: 'zh', label: '切换为中文' } as const) : ({ id: 'en', label: 'Switch to English' } as const)
+    i18n.language === 'vi' ? ({ id: 'en', label: 'Switch to English' } as const) : ({ id: 'vi', label: 'Chuyển sang tiếng Việt' } as const)
   const navigate = useNavigate()
   const nextPageState = useNextPageState()
   const dispatch = useContext(TypingDispatchContext)

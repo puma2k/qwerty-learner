@@ -1,8 +1,9 @@
 import atomForConfig from './atomForConfig'
+import { isVietnamese } from '@/i18n/vietnamese'
 import type { SentenceMode } from '@/utils/db/sentences'
 
 /** From easy to hard. */
-export const ARTICLE_MODES: SentenceMode[] = ['copy', 'cloze', 'translation', 'dictation']
+export const ARTICLE_MODES: SentenceMode[] = isVietnamese() ? ['copy', 'cloze', 'dictation'] : ['copy', 'cloze', 'translation', 'dictation']
 
 /** Reading aloud and what counts as a mistake are the same as for the sentences. */
 export const articleConfigAtom = atomForConfig('articleConfig', {

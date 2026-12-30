@@ -1,6 +1,6 @@
 import i18n from '@/i18n'
 
-const getLocale = () => (i18n.language === 'en' ? 'en' : 'zh-CN')
+const getLocale = () => ({ zh: 'zh-CN', vi: 'vi-VN' })[i18n.language] ?? 'en'
 
 export const formatNumber = (value: number) => value.toLocaleString(getLocale())
 export const formatPercent = (share: number, digits = 0) => `${(share * 100).toFixed(digits)}%`

@@ -1,3 +1,4 @@
+import { isVietnamese, loadMeanings, toVietnamese } from '@/i18n/vietnamese'
 import type { QuestionBank } from '@/utils/clueGuess/rounds'
 import { useCallback, useEffect, useState } from 'react'
 
@@ -17,6 +18,18 @@ async function loadBank(): Promise<Bank> {
   if (loaded) return loaded
   const { default: data } = await import('@/resources/clueGuess/questions.json')
   const bank = data as unknown as QuestionBank
+  if (isVietnamese()) {
+    // The phrases are only translated to Chinese. The meaning of the word stands in for that.
+    const meanings = await loadMeanings()
+    bank.questions = bank.questions.map((question) => {
+      const hint = toVietnamese(question.word, [], meanings)[0] ?? ''
+      return JSON.parse(JSON.stringify(question), (_, value) =>
+        Array.isArray(value) && value.length === 2 && typeof value[1] === 'string' && /[\u3400-\u9fff]/.test(value[1])
+          ? [value[0], hint]
+          : value,
+      )
+    })
+  }
   const questions = new Map(bank.questions.map((question) => [question.word, question]))
   loaded = {
     ...bank,

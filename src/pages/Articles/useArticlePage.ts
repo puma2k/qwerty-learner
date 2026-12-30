@@ -153,7 +153,7 @@ export function useArticlePage({ id, isBlocked = false, onEditAgain }: ArticlePa
     }
   }, [missingRound, article, id])
 
-  const libraryName = article?.library && (i18n.language === 'en' ? article.library.title : article.library.titleZh)
+  const libraryName = article?.library && (i18n.language !== 'zh' ? article.library.title : article.library.titleZh)
   useDocumentTitle(libraryName ?? t('sentence.switch.articles'))
 
   const isTyping = status === 'ready' && !!article && !!round && (!outcome || !!exercise) && !isBlocked

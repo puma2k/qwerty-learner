@@ -153,7 +153,7 @@ function Row({ row: { word, dict, days, details, meaning }, onOpen }: { row: Lea
   const dictionary = idDictionaryMap[dict]
   const date = dayjs().add(days, 'day')
   const isThisYear = date.year() === dayjs().year()
-  const formats = i18n.language === 'en' ? ['MMM D', 'MMM YYYY'] : ['M 月 D 日', 'YYYY 年 M 月']
+  const formats = i18n.language !== 'zh' ? ['MMM D', 'MMM YYYY'] : ['M 月 D 日', 'YYYY 年 M 月']
   const when =
     days === 0
       ? t('memorize.list.due')
